@@ -1,0 +1,7 @@
+﻿pregunta,resultado,denominador_cobertura,interpretacion,limitacion,recomendacion
+¿Cuánto dinero hay en inventario y categorías?,"$1,614,113,846.33 MXN",2665/2675 SKU,"Herramienta: $578,724,511.39 MXN","Valor registrado, no costo",Revisar clase A y verificar precios de mayor exposición
+¿De qué proveedores y ciudades dependemos más?,CR3 42.35%; HHI 947.4,"Valor identificado: $1,614,113,846.33 MXN",Líder proveedor Materiales Huasteca; ciudad San Luis Potosí,No dependencia contractual; ciudad de proveedor,Contrastar alternativas por categoría y contratos
+¿Qué está agotado y qué tan grave es?,"160 SKU, 5.98%",160/2675 SKU con stock válido,0 grupos sin ofertas con stock positivo y stock conocido,No demanda ni duración,Verificar reposición y alternativas disponibles
+¿Hay precios que no tienen sentido?,"85 alertas; $762,360,182.75 MXN asociado",2665/2675 evaluables,Priorizar comparación por artículo y clase A,Atípico no implica error,Validar especificación y cotización
+¿Cómo ha crecido el catálogo?,"2,617 altas válidas, pico 74",2617/2675 SKU,Mes pico: 2026-10,Solo SKU presentes; sin bajas históricas,Auditar cargas de altas y capturar historial
+¿Qué tan confiable es el Portal?,Original 87.78%; final 97.46%,2348/2675; 2607/2675,Reglas simultáneas; pendientes conservados,No exactitud comercial comprobada,"Validaciones obligatorias, listas maestras y controles de fecha/precio"

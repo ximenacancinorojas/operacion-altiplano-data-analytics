@@ -1,0 +1,288 @@
+﻿SKU,Producto,Categoría,Proveedor,Ciudad,Precio (MXN),Existencias,valor_inventario,requiere_revision
+3060476,"Tornillo hexagonal 1/2""",Ferretería,Grupo Ferretero Occidente,Guadalajara,3981.97,404,1608715.88,True
+6284053,"Varilla corrugada 3/8""",Construcción,Distribuidora Norteña,Monterrey,122915.0,147,18068505.0,True
+5567734,Lámpara LED 18 W,Eléctrico,Suministros Peninsulares,Mérida,1308.07,835,1092238.45,True
+6265840,Silicón transparente 280 ml,Acabados,Aceros del Bajío,León,2450.25,654,1602463.5,True
+1961865,Block hueco 15x20x40,Construcción,Distribuidora Norteña,Monterrey,3340.09,715,2388164.35,True
+2672371,Juego de desarmadores 6 pzs,Herramienta,Suministros Peninsulares,Mérida,2414.39,896,2163293.44,True
+2513370,"Tinaco 1,100 L",Plomería,Grupo Ferretero Occidente,Guadalajara,2724.29,697,1898830.13,True
+1552060,Arnés de cuerpo completo,Seguridad,Eléctrica Central,Ciudad de México,1631.38,684,1115863.9200000002,True
+4173651,Impermeabilizante acrílico 5 años 19 L,Acabados,Grupo Constructor Lagunero,Torreón,3021.03,1258,3800455.74,False
+8147414,"Esmeriladora angular 7""",Herramienta,Distribuidora Norteña,Monterrey,1584.21,1057,1674509.97,False
+5617423,Cable THW cal. 10,Eléctrico,Distribuciones Sonorenses,Hermosillo,2016.88,822,1657875.36,False
+2950136,Cable THW cal. 14,Eléctrico,Distribuciones Sonorenses,Hermosillo,941.91,1286,1211296.26,False
+9238526,Impermeabilizante acrílico 5 años 19 L,Acabados,Ferremayoreo del Centro,Toluca,2291.42,1262,2891772.04,False
+4589431,Arnés de cuerpo completo 3 anillos,Seguridad,Distribuidora Norteña,Monterrey,1258.75,1395,1755956.25,False
+7835338,Sellador 5x1 4 L,Acabados,Comercializadora del Golfo,Veracruz,1010.35,1285,1298299.75,False
+1775356,Impermeabilizante acrílico 10 años 19 L,Acabados,Grupo Constructor Lagunero,Torreón,2465.45,528,1301757.5999999999,False
+5864466,Pintura vinílica blanca 4 L,Acabados,Suministros Peninsulares,Mérida,1364.21,1205,1643873.05,False
+7488061,Esmalte alquidálico blanco 1 L,Acabados,Comercializadora del Golfo,Veracruz,19029.0,75,1427175.0,False
+5533142,Impermeabilizante acrílico 10 años 19 L,Acabados,Suministros Peninsulares,Mérida,2902.98,1133,3289076.34,False
+1143698,Cable THW cal. 12,Eléctrico,Distribuciones Sonorenses,Hermosillo,2519.88,1422,3583269.3600000003,False
+1508279,Botas dieléctricas talla 27,Seguridad,Materiales del Valle,Puebla,142023.0,71,10083633.0,False
+7622526,Cable THW cal. 14,Eléctrico,Suministros Peninsulares,Mérida,1959.85,974,1908893.9,False
+6668589,"Tinaco 1,100 L",Plomería,Proveedora Fronteriza,Tijuana,1921.21,1358,2609003.18,False
+5394743,Pintura vinílica blanca 4 L,Acabados,Abastecedora Oaxaqueña,Oaxaca,2727.58,737,2010226.46,False
+5410777,Tinaco 450 L,Plomería,Eléctrica Central,Ciudad de México,3137.41,910,2855043.1,False
+7052537,Impermeabilizante acrílico 10 años 19 L,Acabados,Materiales Huasteca,San Luis Potosí,1905.86,626,1193068.3599999999,False
+2204060,Pintura vinílica blanca 4 L,Acabados,Herrajes y Tornillería Pacífico,Mazatlán,2349.24,1422,3340619.28,False
+8732535,"Rotomartillo SDS 1,050 W",Herramienta,Aceros del Bajío,León,2995.89,406,1216331.3399999999,True
+3868715,"Rotomartillo SDS 1,050 W",Herramienta,Proveedora Fronteriza,Tijuana,4646.41,684,3178144.44,False
+7516429,Cable THW cal. 14,Eléctrico,Comercializadora del Golfo,Veracruz,1644.45,866,1424093.7,False
+1269933,Botas dieléctricas talla 26,Seguridad,Ferremayoreo del Centro,Toluca,1087.53,1407,1530154.71,False
+4797954,Pintura vinílica blanca 4 L,Acabados,Eléctrica Central,Ciudad de México,2804.76,1188,3332054.8800000004,False
+8846362,Guante de nitrilo caja 50,Seguridad,Grupo Ferretero Occidente,Guadalajara,19910.0,646,12861860.0,False
+6089199,Taladro percutor 500 W,Herramienta,Aceros del Bajío,León,1147.76,1083,1243024.08,False
+4520432,"Esmeriladora angular 4 1/2""",Herramienta,Comercializadora del Golfo,Veracruz,2609.86,469,1224024.34,False
+8889127,"Esmeriladora angular 4 1/2""",Herramienta,Materiales del Valle,Puebla,3189.47,1014,3234122.5799999996,False
+4858450,Impermeabilizante acrílico 5 años 19 L,Acabados,Grupo Constructor Lagunero,Torreón,1259.92,1417,1785306.6400000001,False
+3983611,"Esmeriladora angular 7""",Herramienta,Grupo Constructor Lagunero,Torreón,1321.52,1073,1417990.96,False
+9756236,Tinaco 750 L,Plomería,Eléctrica Central,Ciudad de México,238387.0,36,8581932.0,False
+1743317,"Esmeriladora angular 7""",Herramienta,Insumos Industriales de Querétaro,Querétaro,2782.13,1417,3942278.21,False
+2168856,Arnés de cuerpo completo 1 anillo,Seguridad,Eléctrica Central,Ciudad de México,1468.37,1427,2095363.9899999998,False
+2274395,Impermeabilizante acrílico 5 años 19 L,Acabados,Insumos Industriales de Querétaro,Querétaro,1584.9,966,1531013.4000000001,False
+4036027,Cable THW cal. 10,Eléctrico,Proveedora Fronteriza,Tijuana,1513.21,683,1033522.43,False
+6969191,"Llave de paso 3/4""",Plomería,Materiales del Valle,Puebla,15003.0,920,13802760.0,False
+2573921,pintura vinílica blanca 4 l,Acabados,Herrajes y Tornillería Pacífico,Mazatlán,1520.65,1412,2147157.8000000003,False
+9518357,Juego de desarmadores 6 pzs,Herramienta,Materiales del Valle,Puebla,40901.0,49,2004149.0,False
+9190117,"Esmeriladora angular 4 1/2""",Herramienta,Grupo Ferretero Occidente,Guadalajara,2159.34,1012,2185252.08,False
+9137522,Rotomartillo SDS 800 W,Herramienta,Grupo Constructor Lagunero,Torreón,4807.0,839,4033073.0,False
+8441492,Rotomartillo SDS 800 W,Herramienta,Distribuidora Norteña,Monterrey,5059.94,663,3354740.2199999997,False
+9893585,Cable THW cal. 10,Eléctrico,Aceros del Bajío,León,1809.89,1120,2027076.8,False
+6746846,"Esmeriladora angular 7""",Herramienta,Comercializadora del Golfo,Veracruz,1893.86,1374,2602163.6399999997,False
+3202199,"Rotomartillo SDS 1,050 W",Herramienta,Herrajes y Tornillería Pacífico,Mazatlán,4914.87,1246,6123928.02,False
+8421329,Taladro percutor 500 W,Herramienta,Abastecedora Oaxaqueña,Oaxaca,1520.55,1468,2232167.4,False
+6811853,Tinaco 750 L,Plomería,Suministros Peninsulares,Mérida,3477.97,1440,5008276.8,False
+1064499,Cable THW cal. 14,Eléctrico,Grupo Ferretero Occidente,Guadalajara,1392.44,861,1198890.84,False
+8902234,"Rotomartillo SDS 1,050 W",Herramienta,Distribuciones Sonorenses,Hermosillo,2950.8,625,1844250.0,False
+5107474,Sellador 5x1 4 L,Acabados,Materiales del Valle,Puebla,1343.81,1202,1615259.6199999999,False
+9423489,Extensión uso rudo 5 m,Eléctrico,Suministros Peninsulares,Mérida,47162.0,37,1744994.0,False
+5756406,"Esmeriladora angular 4 1/2""",Herramienta,Insumos Industriales de Querétaro,Querétaro,1233.55,1345,1659124.75,False
+6389665,"Tinaco 1,100 L",Plomería,Eléctrica Central,Ciudad de México,3426.69,947,3245075.43,False
+4762119,Impermeabilizante acrílico 10 años 19 L,Acabados,Abastecedora Oaxaqueña,Oaxaca,2399.41,1108,2658546.28,False
+2016830,Tinaco 450 L,Plomería,Comercializadora del Golfo,Veracruz,3501.76,979,3428223.04,False
+4382598,Taladro percutor 650 W,Herramienta,Herrajes y Tornillería Pacífico,Mazatlán,2371.8,1365,3237507.0000000005,False
+1945046,"Tinaco 1,100 L",Plomería,Aceros del Bajío,León,3721.02,916,3408454.32,False
+9581778,"Tubo de cobre 3/4"" 6 m",Plomería,Grupo Ferretero Occidente,Guadalajara,1059.33,1450,1536028.5,False
+2304349,Cable THW cal. 14,Eléctrico,Aceros del Bajío,León,1675.93,1241,2079829.1300000001,False
+6868717,Botas dieléctricas talla 28,Seguridad,Materiales Huasteca,San Luis Potosí,117785.0,1219,143579915.0,False
+3583608,Pintura vinílica blanca 4 L,Acabados,Materiales del Valle,Puebla,2298.25,621,1427213.25,False
+5654484,Tinaco 750 L,Plomería,Abastecedora Oaxaqueña,Oaxaca,2084.82,1491,3108466.62,False
+8236357,Arnés de cuerpo completo 3 anillos,Seguridad,Grupo Constructor Lagunero,Torreón,1645.4,676,1112290.4000000001,False
+3660265,Tinaco 750 L,Plomería,Distribuciones Sonorenses,Hermosillo,2219.21,835,1853040.35,False
+1494894,Cable THW cal. 14,Eléctrico,Materiales Huasteca,San Luis Potosí,2260.25,794,1794638.5,False
+6609047,"Rotomartillo SDS 1,050 W",Herramienta,Abastecedora Oaxaqueña,Oaxaca,5005.06,1429,7152230.74,False
+4776054,Centro de carga 4 polos,Eléctrico,Distribuciones Sonorenses,Hermosillo,993.16,1038,1030900.08,False
+3819442,Tinaco 750 L,Plomería,Proveedora Fronteriza,Tijuana,1773.54,730,1294684.2,False
+2114972,Botas dieléctricas talla 28,Seguridad,Eléctrica Central,Ciudad de México,1360.14,866,1177881.24,False
+8766974,Pintura vinílica blanca 4 L,Acabados,Grupo Constructor Lagunero,Torreón,1945.93,1439,2800193.27,False
+2103893,Contacto dúplex polarizado,Eléctrico,Grupo Ferretero Occidente,Guadalajara,6563.0,775,5086325.0,False
+9894698,Botas dieléctricas talla 26,Seguridad,Herrajes y Tornillería Pacífico,Mazatlán,805.05,1413,1137535.65,False
+6392904,Impermeabilizante acrílico 5 años 19 L,Acabados,Materiales Huasteca,San Luis Potosí,1761.14,618,1088384.52,False
+7418320,"Cadena galvanizada 3/16"" m",Ferretería,Comercializadora del Golfo,Veracruz,5690.0,671,3817990.0,False
+2511524,Arnés de cuerpo completo 1 anillo,Seguridad,Aceros del Bajío,León,2762.09,795,2195861.5500000003,False
+6515912,Cable THW cal. 14,Eléctrico,Grupo Constructor Lagunero,Torreón,2573.48,1168,3005824.64,False
+4492627,"Esmeriladora angular 4 1/2""",Herramienta,Proveedora Fronteriza,Tijuana,3096.7,856,2650775.1999999997,False
+6551803,"Rotomartillo SDS 1,050 W",Herramienta,Grupo Ferretero Occidente,Guadalajara,3189.37,1062,3387110.94,False
+8754434,Centro de carga 8 polos,Eléctrico,Grupo Constructor Lagunero,Torreón,1326.98,1014,1345557.72,False
+2494258,"Rotomartillo SDS 1,050 W",Herramienta,Ferremayoreo del Centro,Toluca,3349.81,1022,3423505.82,False
+2763302,"Rotomartillo SDS 1,050 W",Herramienta,Suministros Peninsulares,Mérida,2977.99,566,1685542.3399999999,False
+2545028,Rotomartillo SDS 800 W,Herramienta,Insumos Industriales de Querétaro,Querétaro,3946.96,771,3043106.16,False
+4366530,Impermeabilizante acrílico 10 años 19 L,Acabados,Materiales Huasteca,San Luis Potosí,1909.1,1181,2254647.1,False
+6141953,"Rotomartillo SDS 1,050 W",Herramienta,Distribuidora Norteña,Monterrey,4225.14,1206,5095518.840000001,False
+8710666,Impermeabilizante acrílico 5 años 19 L,Acabados,Eléctrica Central,Ciudad de México,1801.5,1446,2604969.0,False
+9502736,Cable THW cal. 10,Eléctrico,Suministros Peninsulares,Mérida,1908.33,1310,2499912.3,False
+3982403,Impermeabilizante acrílico 5 años 19 L,Acabados,Materiales del Valle,Puebla,1570.26,1383,2171669.58,False
+2412778,Impermeabilizante acrílico 10 años 19 L,Acabados,Materiales Huasteca,San Luis Potosí,2144.26,796,1706830.9600000002,False
+8084116,Arnés de cuerpo completo 1 anillo,Seguridad,Grupo Ferretero Occidente,Guadalajara,2610.8,1314,3430591.2,False
+5493558,"Rotomartillo SDS 1,050 W",Herramienta,Distribuciones Sonorenses,Hermosillo,1951.11,567,1106279.3699999999,False
+6172328,Sellador 5x1 4 L,Acabados,Eléctrica Central,Ciudad de México,868.37,1373,1192272.01,False
+4240999,Botas dieléctricas talla 26,Seguridad,Distribuidora Norteña,Monterrey,1303.83,1168,1522873.44,False
+8151098,Impermeabilizante acrílico 10 años 19 L,Acabados,Aceros del Bajío,León,2434.58,1111,2704818.38,False
+6753070,Pintura vinílica color 19 L,Acabados,Materiales Huasteca,San Luis Potosí,1752.48,597,1046230.56,False
+1064388,Rotomartillo SDS 800 W,Herramienta,Abastecedora Oaxaqueña,Oaxaca,4606.58,371,1709041.18,False
+9691767,Arnés de cuerpo completo 3 anillos,Seguridad,Aceros del Bajío,León,2166.09,1099,2380532.91,False
+8899415,Impermeabilizante acrílico 10 años 19 L,Acabados,Suministros Peninsulares,Mérida,2848.06,698,1987945.88,False
+6679447,"Esmeriladora angular 7""",Herramienta,Comercializadora del Golfo,Veracruz,309298.0,18,5567364.0,False
+9321654,"Esmeriladora angular 7""",Herramienta,Grupo Constructor Lagunero,Torreón,2172.58,747,1622917.26,False
+2202328,Cable THW cal. 12,Eléctrico,Ferremayoreo del Centro,Toluca,2137.8,691,1477219.8,True
+5751824,Rotomartillo SDS 800 W,Herramienta,Distribuciones Sonorenses,Hermosillo,4992.98,639,3190514.2199999997,False
+9113900,Arnés de cuerpo completo 1 anillo,Seguridad,Eléctrica Central,Ciudad de México,1292.38,1216,1571534.08,False
+9245000,Arnés de cuerpo completo 1 anillo,Seguridad,Insumos Industriales de Querétaro,Querétaro,2585.82,704,1820417.28,False
+4555671,"Tinaco 1,100 L",Plomería,Distribuciones Sonorenses,Hermosillo,3526.65,1170,4126180.5,False
+7394941,Rotomartillo SDS 800 W,Herramienta,Aceros del Bajío,León,2759.71,687,1895920.77,False
+4768346,Cable THW cal. 12,Eléctrico,Abastecedora Oaxaqueña,Oaxaca,1427.48,797,1137701.56,False
+5231892,Botas dieléctricas talla 27,Seguridad,Comercializadora del Golfo,Veracruz,1157.61,1478,1710947.5799999998,False
+7979785,Pintura vinílica color 19 L,Acabados,Proveedora Fronteriza,Tijuana,1319.47,1078,1422388.66,False
+3074434,Taladro percutor 800 W,Herramienta,Materiales Huasteca,San Luis Potosí,135239.0,397,53689883.0,False
+9488647,Taladro percutor 800 W,Herramienta,Materiales del Valle,Puebla,1334.36,1129,1506492.44,False
+1946779,Arnés de cuerpo completo 1 anillo,Seguridad,Suministros Peninsulares,Mérida,1732.57,978,1694453.46,False
+4252897,Tinaco 750 L,Plomería,Grupo Constructor Lagunero,Torreón,2668.68,656,1750654.0799999998,False
+8209716,Cable THW cal. 14,Eléctrico,Proveedora Fronteriza,Tijuana,2526.26,1050,2652573.0,False
+7165947,Botas dieléctricas talla 28,Seguridad,Materiales del Valle,Puebla,1094.21,943,1031840.03,False
+1231266,Impermeabilizante acrílico 10 años 19 L,Acabados,Distribuciones Sonorenses,Hermosillo,1994.58,672,1340357.76,False
+3487469,Lentes de seguridad claros,Seguridad,Grupo Ferretero Occidente,Guadalajara,6463.0,651,4207413.0,False
+4498074,"Tubo de cobre 3/4"" 6 m",Plomería,Abastecedora Oaxaqueña,Oaxaca,91776.0,101,9269376.0,False
+8827164,Pintura vinílica color 19 L,Acabados,Insumos Industriales de Querétaro,Querétaro,1957.06,1377,2694871.62,False
+6442214,Arnés de cuerpo completo 3 anillos,Seguridad,Materiales Huasteca,San Luis Potosí,2797.79,641,1793383.39,False
+8123612,Sellador 5x1 19 L,Acabados,Ferremayoreo del Centro,Toluca,1365.3,1011,1380318.3,False
+3649887,Tinaco 450 L,Plomería,Ferremayoreo del Centro,Toluca,2878.27,1266,3643889.82,False
+5474287,"Tornillo hexagonal 1/4""",Ferretería,Grupo Ferretero Occidente,Guadalajara,1585.0,975,1545375.0,False
+8808104,Taladro percutor 500 W,Herramienta,Insumos Industriales de Querétaro,Querétaro,1680.82,1234,2074131.88,False
+5592545,"Tubo de cobre 1/2"" 6 m",Plomería,Grupo Ferretero Occidente,Guadalajara,1173.53,985,1155927.05,False
+4167272,Impermeabilizante acrílico 10 años 19 L,Acabados,Herrajes y Tornillería Pacífico,Mazatlán,1864.95,583,1087265.85,False
+7891054,Rotomartillo SDS 800 W,Herramienta,Grupo Ferretero Occidente,Guadalajara,3856.43,1438,5545546.34,False
+6271581,Taladro percutor 800 W,Herramienta,Distribuidora Norteña,Monterrey,2223.79,1206,2681890.7399999998,False
+5539974,"Rotomartillo SDS 1,050 W",Herramienta,Materiales Huasteca,San Luis Potosí,3940.14,332,1308126.48,False
+5378395,"Esmeriladora angular 7""",Herramienta,Abastecedora Oaxaqueña,Oaxaca,1651.1,1477,2438674.6999999997,False
+6819082,"Esmeriladora angular 7""",Herramienta,Suministros Peninsulares,Mérida,1148.37,1376,1580157.1199999999,False
+1000608,Cable THW cal. 10,Eléctrico,Distribuidora Norteña,Monterrey,2547.48,1167,2972909.16,False
+6846695,"Esmeriladora angular 7""",Herramienta,Grupo Ferretero Occidente,Guadalajara,2026.01,669,1355400.69,False
+5118673,Arnés de cuerpo completo 1 anillo,Seguridad,Eléctrica Central,Ciudad de México,1660.4,1143,1897837.2000000002,False
+9908315,"ROTOMARTILLO SDS 1,050 W",Herramienta,Suministros Peninsulares,Mérida,3725.76,854,3181799.04,False
+3962098,Impermeabilizante acrílico 5 años 19 L,Acabados,Proveedora Fronteriza,Tijuana,3369.09,406,1367850.54,False
+5408112,"Rotomartillo SDS 1,050 W",Herramienta,Abastecedora Oaxaqueña,Oaxaca,5083.13,290,1474107.7,False
+9282025,Impermeabilizante acrílico 5 años 19 L,Acabados,Grupo Ferretero Occidente,Guadalajara,2242.68,574,1287298.3199999998,False
+2427142,Rotomartillo SDS 800 W,Herramienta,Comercializadora del Golfo,Veracruz,323373.0,535,173004555.0,False
+9202768,Taladro percutor 800 W,Herramienta,Grupo Constructor Lagunero,Torreón,2235.21,1260,2816364.6,False
+9975695,"Esmeriladora angular 4 1/2""",Herramienta,Comercializadora del Golfo,Veracruz,975.59,1315,1282900.85,False
+6779971,Taladro percutor 650 W,Herramienta,Distribuciones Sonorenses,Hermosillo,1232.58,1016,1252301.28,False
+6701274,Arnés de cuerpo completo 3 anillos,Seguridad,Ferremayoreo del Centro,Toluca,2570.64,1462,3758275.6799999997,False
+3043131,"Tinaco 1,100 L",Plomería,Suministros Peninsulares,Mérida,1901.5,1181,2245671.5,False
+1296195,"Rotomartillo SDS 1,050 W",Herramienta,Comercializadora del Golfo,Veracruz,1940.34,1258,2440947.7199999997,False
+6225497,Botas dieléctricas talla 28,Seguridad,Proveedora Fronteriza,Tijuana,1054.39,1432,1509886.4800000002,False
+6625238,"Tubo de cobre 3/4"" 6 m",Plomería,Comercializadora del Golfo,Veracruz,1118.78,1417,1585311.26,False
+6933015,Contacto dúplex con tierra,Eléctrico,Abastecedora Oaxaqueña,Oaxaca,2992.0,1451,4341392.0,False
+2787021,"Tinaco 1,100 L",Plomería,Herrajes y Tornillería Pacífico,Mazatlán,2941.39,1300,3823807.0,False
+6967959,Cable THW cal. 10,Eléctrico,Grupo Constructor Lagunero,Torreón,1879.77,1316,2473777.32,False
+3834058,Botas dieléctricas talla 26,Seguridad,Comercializadora del Golfo,Veracruz,1300.95,1434,1865562.3,False
+4053873,Impermeabilizante acrílico 10 años 19 L,Acabados,Grupo Ferretero Occidente,Guadalajara,3333.93,934,3113890.6199999996,False
+7281726,Impermeabilizante acrílico 5 años 19 L,Acabados,Aceros del Bajío,León,3291.15,1178,3876974.7,False
+7716851,Sellador 5x1 4 L,Acabados,Grupo Ferretero Occidente,Guadalajara,922.72,1388,1280735.36,False
+1333258,"Esmeriladora angular 7""",Herramienta,Insumos Industriales de Querétaro,Querétaro,1134.69,1230,1395668.7,False
+4158545,Pintura vinílica color 19 L,Acabados,Distribuidora Norteña,Monterrey,2724.93,792,2158144.56,False
+3098055,Impermeabilizante acrílico 10 años 19 L,Acabados,Proveedora Fronteriza,Tijuana,3150.62,356,1121620.72,False
+3397119,Pintura vinílica color 19 L,Acabados,Grupo Ferretero Occidente,Guadalajara,2481.95,624,1548736.7999999998,False
+1229540,Pintura vinílica blanca 4 L,Acabados,Comercializadora del Golfo,Veracruz,1132.45,916,1037324.2000000001,False
+7626900,Impermeabilizante acrílico 5 años 19 L,Acabados,Herrajes y Tornillería Pacífico,Mazatlán,2651.61,939,2489861.79,False
+6421232,Sellador 5x1 19 L,Acabados,Herrajes y Tornillería Pacífico,Mazatlán,1039.84,1237,1286282.0799999998,False
+6858302,Arnés de cuerpo completo 1 anillo,Seguridad,Grupo Constructor Lagunero,Torreón,1135.38,1088,1235293.4400000002,False
+7763831,Rotomartillo SDS 800 W,Herramienta,Proveedora Fronteriza,Tijuana,2678.76,472,1264374.7200000002,False
+8099803,Arnés de cuerpo completo 3 anillos,Seguridad,Abastecedora Oaxaqueña,Oaxaca,2750.15,694,1908604.1,False
+4260466,Cable THW cal. 14,Eléctrico,Comercializadora del Golfo,Veracruz,1758.29,790,1389049.0999999999,False
+4542880,Cable THW cal. 14,Eléctrico,Aceros del Bajío,León,1050.51,1118,1174470.18,False
+6065763,"Tubo de cobre 3/4"" 6 m",Plomería,Grupo Constructor Lagunero,Torreón,1082.9,1352,1464080.8,False
+5199368,Cable THW cal. 12,Eléctrico,Distribuidora Norteña,Monterrey,1646.1,1388,2284786.8,False
+6102347,Lentes de seguridad oscuros,Seguridad,Abastecedora Oaxaqueña,Oaxaca,12980.0,575,7463500.0,True
+9078809,Arnés de cuerpo completo 1 anillo,Seguridad,Ferremayoreo del Centro,Toluca,1908.62,1004,1916254.48,False
+8618463,"Tinaco 1,100 L",Plomería,Suministros Peninsulares,Mérida,2756.75,878,2420426.5,False
+4946239,Tinaco 750 L,Plomería,Materiales del Valle,Puebla,1568.45,1067,1673536.1500000001,False
+3953647,Cable THW cal. 10,Eléctrico,Distribuciones Sonorenses,Hermosillo,2530.56,816,2064936.96,False
+5152402,Taladro percutor 500 W,Herramienta,Proveedora Fronteriza,Tijuana,2256.74,1222,2757736.28,False
+8440568,Tinaco 450 L,Plomería,Materiales del Valle,Puebla,3607.9,1273,4592856.7,False
+4581418,Arnés de cuerpo completo 1 anillo,Seguridad,Suministros Peninsulares,Mérida,1621.66,1061,1720581.26,False
+7684385,Pintura vinílica blanca 4 L,Acabados,Materiales Huasteca,San Luis Potosí,1898.53,1163,2207990.39,False
+3976509,Rotomartillo SDS 800 W,Herramienta,Suministros Peninsulares,Mérida,1952.28,1310,2557486.8,False
+5508784,Tinaco 450 L,Plomería,Insumos Industriales de Querétaro,Querétaro,2947.36,456,1343996.1600000001,False
+1798758,Taladro percutor 500 W,Herramienta,Grupo Constructor Lagunero,Torreón,1916.44,1383,2650436.52,False
+5393200,Arena cernida m³,Construcción,Herrajes y Tornillería Pacífico,Mazatlán,44889.0,1057,47447673.0,False
+3726788,"Tubo de cobre 1/2"" 6 m",Plomería,Eléctrica Central,Ciudad de México,1005.5,1350,1357425.0,False
+2812148,Arnés de cuerpo completo 3 anillos,Seguridad,Distribuidora Norteña,Monterrey,2230.95,760,1695521.9999999998,False
+1909925,Tinaco 450 L,Plomería,Comercializadora del Golfo,Veracruz,2822.29,1173,3310546.17,False
+2616178,"Tinaco 1,100 L",Plomería,Ferremayoreo del Centro,Toluca,1495.31,968,1447460.0799999998,False
+1821174,Cable THW cal. 10,Eléctrico,Ferremayoreo del Centro,Toluca,2111.99,539,1138362.6099999999,False
+8683912,Arnés de cuerpo completo 1 anillo,Seguridad,Proveedora Fronteriza,Tijuana,2627.7,912,2396462.4,False
+9632202,Centro de carga 2 polos,Eléctrico,Grupo Constructor Lagunero,Torreón,1113.44,1040,1157977.6,False
+7028833,Pintura vinílica blanca 4 L,Acabados,Grupo Constructor Lagunero,Torreón,2051.34,782,1604147.8800000001,False
+9826101,Rotomartillo SDS 800 W,Herramienta,Abastecedora Oaxaqueña,Oaxaca,4226.98,1446,6112213.079999999,False
+7375489,"Rotomartillo SDS 1,050 W",Herramienta,Grupo Ferretero Occidente,Guadalajara,4284.65,1306,5595752.899999999,False
+6969019,"Tinaco 1,100 L",Plomería,Ferremayoreo del Centro,Toluca,2656.95,474,1259394.2999999998,False
+5630994,"Esmeriladora angular 7""",Herramienta,Materiales Huasteca,San Luis Potosí,2018.66,1139,2299253.74,False
+6985496,Impermeabilizante acrílico 5 años 19 L,Acabados,Herrajes y Tornillería Pacífico,Mazatlán,1468.85,1231,1808154.3499999999,False
+6535262,"Esmeriladora angular 7""",Herramienta,Grupo Constructor Lagunero,Torreón,1374.41,1294,1778486.54,False
+4341933,Arena cernida m³,Construcción,Insumos Industriales de Querétaro,Querétaro,49414.0,85,4200190.0,False
+2579927,Impermeabilizante acrílico 5 años 19 L,Acabados,Grupo Constructor Lagunero,Torreón,3293.18,317,1043938.0599999999,False
+6296303,Rotomartillo SDS 800 W,Herramienta,Ferremayoreo del Centro,Toluca,2994.59,1119,3350946.21,False
+1332113,Botas dieléctricas talla 27,Seguridad,Distribuciones Sonorenses,Hermosillo,1067.52,1031,1100613.1199999999,False
+1514056,"Esmeriladora angular 7""",Herramienta,Distribuidora Norteña,Monterrey,2251.98,859,1934450.82,False
+5147019,Impermeabilizante acrílico 5 años 19 L,Acabados,Aceros del Bajío,León,2656.52,1172,3113441.44,True
+9025415,Botas dieléctricas talla 27,Seguridad,Aceros del Bajío,León,1407.81,1434,2018799.54,False
+4827275,"Tinaco 1,100 L",Plomería,Suministros Peninsulares,Mérida,2991.58,567,1696225.8599999999,False
+2573602,Arnés de cuerpo completo 1 anillo,Seguridad,Materiales del Valle,Puebla,2348.3,1230,2888409.0,False
+1889827,"Esmeriladora angular 4 1/2""",Herramienta,Insumos Industriales de Querétaro,Querétaro,1219.89,1123,1369936.4700000002,False
+1645848,"Llave de paso 1/2""",Plomería,Eléctrica Central,Ciudad de México,26732.0,400,10692800.0,False
+3970264,"Tinaco 1,100 L",Plomería,Ferremayoreo del Centro,Toluca,2262.82,897,2029749.54,False
+1538728,Cable THW cal. 12,Eléctrico,Suministros Peninsulares,Mérida,2052.38,1040,2134475.2,False
+4027577,Arnés de cuerpo completo 1 anillo,Seguridad,Grupo Constructor Lagunero,Torreón,2588.26,1205,3118853.3000000003,False
+7618411,"Esmeriladora angular 7""",Herramienta,Grupo Constructor Lagunero,Torreón,131954.0,33,4354482.0,False
+9118203,Taladro percutor 500 W,Herramienta,Ferremayoreo del Centro,Toluca,1466.94,1058,1552022.52,False
+3989274,Tinaco 750 L,Plomería,Insumos Industriales de Querétaro,Querétaro,378941.0,27,10231407.0,False
+2887676,Tinaco 450 L,Plomería,Distribuciones Sonorenses,Hermosillo,3471.68,836,2902324.48,False
+2694135,Arnés de cuerpo completo 1 anillo,Seguridad,Grupo Constructor Lagunero,Torreón,1403.41,1247,1750052.27,False
+2898744,Cable THW cal. 10,Eléctrico,Materiales del Valle,Puebla,2174.63,685,1489621.55,False
+1225935,Thinner estándar 1 L,Acabados,Materiales Huasteca,San Luis Potosí,12223.0,1028,12565244.0,False
+8345906,taladro percutor 650 w,Herramienta,Proveedora Fronteriza,Tijuana,1937.54,850,1646909.0,False
+8991645,Rotomartillo SDS 800 W,Herramienta,Comercializadora del Golfo,Veracruz,275714.0,152,41908528.0,False
+4867775,"Esmeriladora angular 7""",Herramienta,Herrajes y Tornillería Pacífico,Mazatlán,1791.49,1097,1965264.53,False
+7973526,Taladro percutor 800 W,Herramienta,Proveedora Fronteriza,Tijuana,1225.81,1337,1638907.97,False
+1989649,Arnés de cuerpo completo 1 anillo,Seguridad,Distribuciones Sonorenses,Hermosillo,2022.34,1427,2885879.1799999997,False
+4086983,Impermeabilizante acrílico 10 años 19 L,Acabados,Materiales Huasteca,San Luis Potosí,2682.81,1170,3138887.6999999997,False
+1696053,Arnés de cuerpo completo 1 anillo,Seguridad,Herrajes y Tornillería Pacífico,Mazatlán,2597.46,777,2018226.42,False
+1188429,"Rotomartillo SDS 1,050 W",Herramienta,Proveedora Fronteriza,Tijuana,4418.46,490,2165045.4,False
+1814892,Tinaco 450 L,Plomería,Ferremayoreo del Centro,Toluca,2962.95,912,2702210.4,False
+3999648,Impermeabilizante acrílico 5 años 19 L,Acabados,Comercializadora del Golfo,Veracruz,3024.97,786,2377626.42,False
+2965825,"Esmeriladora angular 4 1/2""",Herramienta,Eléctrica Central,Ciudad de México,2585.73,1470,3801023.1,False
+7382529,Taladro percutor 800 W,Herramienta,Grupo Ferretero Occidente,Guadalajara,2241.72,1409,3158583.4799999995,True
+6203733,"Rotomartillo SDS 1,050 W",Herramienta,Distribuidora Norteña,Monterrey,2836.39,766,2172674.7399999998,False
+6706869,Pintura vinílica color 19 L,Acabados,Distribuidora Norteña,Monterrey,1616.16,823,1330099.6800000002,False
+3338694,Sellador 5x1 19 L,Acabados,Distribuidora Norteña,Monterrey,1142.9,993,1134899.7000000002,True
+5878836,Impermeabilizante acrílico 5 años 19 L,Acabados,Abastecedora Oaxaqueña,Oaxaca,2185.21,1315,2873551.15,False
+6701943,Rotomartillo SDS 800 W,Herramienta,Grupo Constructor Lagunero,Torreón,5179.89,1122,5811836.58,False
+1869686,Pintura vinílica color 19 L,Acabados,Ferremayoreo del Centro,Toluca,2046.31,615,1258480.65,False
+4720115,"Tinaco 1,100 L",Plomería,Insumos Industriales de Querétaro,Querétaro,2473.98,1176,2909400.48,False
+3049979,"Esmeriladora angular 4 1/2""",Herramienta,Distribuidora Norteña,Monterrey,2719.7,1213,3298996.0999999996,False
+8864947,Arnés de cuerpo completo 1 anillo,Seguridad,Distribuidora Norteña,Monterrey,1600.41,1301,2082133.4100000001,False
+3548480,Botas dieléctricas talla 27,Seguridad,Distribuciones Sonorenses,Hermosillo,1035.6,1249,1293464.4,False
+9573457,"Tubo de cobre 1/2"" 6 m",Plomería,Aceros del Bajío,León,1266.94,877,1111106.3800000001,False
+2135685,Tinaco 750 L,Plomería,Herrajes y Tornillería Pacífico,Mazatlán,2844.98,587,1670003.26,False
+5345865,"Rotomartillo SDS 1,050 W",Herramienta,Ferremayoreo del Centro,Toluca,4315.16,1154,4979694.64,False
+9418211,Tinaco 750 L,Plomería,Eléctrica Central,Ciudad de México,1686.36,1232,2077595.5199999998,False
+6793954,"Rotomartillo SDS 1,050 W",Herramienta,Proveedora Fronteriza,Tijuana,4496.39,578,2598913.4200000004,False
+5152398,Mortero 50 kg,Construcción,Ferremayoreo del Centro,Toluca,9369.0,423,3963087.0,False
+1782724,"Pinza de electricista 9""",Herramienta,Proveedora Fronteriza,Tijuana,20160.0,926,18668160.0,False
+1302512,"Esmeriladora angular 7""",Herramienta,Abastecedora Oaxaqueña,Oaxaca,2868.09,833,2389118.97,False
+9722711,"Esmeriladora angular 7""",Herramienta,Abastecedora Oaxaqueña,Oaxaca,2378.4,431,1025090.4,False
+2779193,"Clavo estándar 2 1/2"" kg",Ferretería,Abastecedora Oaxaqueña,Oaxaca,4628.0,1379,6382012.0,False
+1645149,Pintura vinílica color 19 L,Acabados,Materiales del Valle,Puebla,1598.55,844,1349176.2,False
+6758950,Botas dieléctricas talla 28,Seguridad,Suministros Peninsulares,Mérida,1427.34,825,1177555.5,False
+1947155,Rotomartillo SDS 800 W,Herramienta,Eléctrica Central,Ciudad de México,4272.03,1320,5639079.6,False
+3670727,Impermeabilizante acrílico 5 años 19 L,Acabados,Aceros del Bajío,León,2171.07,611,1326523.77,False
+3506467,Impermeabilizante acrílico 10 años 19 L,Acabados,Grupo Ferretero Occidente,Guadalajara,2901.11,796,2309283.56,False
+3808675,Tinaco 750 L,Plomería,Proveedora Fronteriza,Tijuana,1765.94,779,1375667.26,False
+7015651,Centro de carga 2 polos,Eléctrico,Ferremayoreo del Centro,Toluca,79770.0,670,53445900.0,False
+8739896,Arnés de cuerpo completo 3 anillos,Seguridad,Comercializadora del Golfo,Veracruz,1722.95,945,1628187.75,False
+1541197,"Varilla corrugada 5/8""",Construcción,Materiales Huasteca,San Luis Potosí,19885.0,1387,27580495.0,False
+1449578,Taladro percutor 650 W,Herramienta,Distribuidora Norteña,Monterrey,1400.6,1408,1972044.7999999998,False
+6547810,Cable THW cal. 12,Eléctrico,Distribuidora Norteña,Monterrey,2252.29,584,1315337.3599999999,False
+7271622,"Esmeriladora angular 7""",Herramienta,Grupo Constructor Lagunero,Torreón,2163.92,589,1274548.8800000001,False
+3276146,Sellador 5x1 4 L,Acabados,Grupo Constructor Lagunero,Torreón,1076.34,1149,1236714.66,False
+5286606,"Rotomartillo SDS 1,050 W",Herramienta,Grupo Ferretero Occidente,Guadalajara,363747.0,42,15277374.0,False
+1198298,"Tinaco 1,100 L",Plomería,Eléctrica Central,Ciudad de México,2963.88,609,1805002.9200000002,False
+1491862,Centro de carga 2 polos,Eléctrico,Abastecedora Oaxaqueña,Oaxaca,1393.52,1296,1806001.92,False
+9029033,Pintura vinílica blanca 19 L,Acabados,Abastecedora Oaxaqueña,Oaxaca,1972.64,587,1157939.6800000002,False
+9196575,Cable THW cal. 10,Eléctrico,Distribuciones Sonorenses,Hermosillo,919.06,1137,1044971.22,False
+2292841,"Llave de paso 1/2""",Plomería,Suministros Peninsulares,Mérida,11705.0,217,2539985.0,False
+1620528,Cable THW cal. 12,Eléctrico,Insumos Industriales de Querétaro,Querétaro,1588.02,1444,2293100.88,False
+5478149,Cable THW cal. 14,Eléctrico,Distribuidora Norteña,Monterrey,1751.87,806,1412007.22,False
+6181627,Sellador 5x1 19 L,Acabados,Ferremayoreo del Centro,Toluca,1144.77,877,1003963.29,False
+6433563,Impermeabilizante acrílico 5 años 19 L,Acabados,Proveedora Fronteriza,Tijuana,2975.22,657,1954719.5399999998,False
+2182302,Taladro percutor 800 W,Herramienta,Distribuidora Norteña,Monterrey,1529.84,1065,1629279.5999999999,False
+8521796,Impermeabilizante acrílico 10 años 19 L,Acabados,Abastecedora Oaxaqueña,Oaxaca,3253.33,843,2742557.19,False
+1569315,"Esmeriladora angular 7""",Herramienta,Herrajes y Tornillería Pacífico,Mazatlán,1277.21,1175,1500721.75,False
+3873663,arnés de cuerpo completo 3 anillos,Seguridad,Materiales del Valle,Puebla,2755.6,1331,3667703.6,False
+9443038,Taladro percutor 500 W,Herramienta,Abastecedora Oaxaqueña,Oaxaca,2307.44,446,1029118.24,False
+1709008,Rotomartillo SDS 800 W,Herramienta,Abastecedora Oaxaqueña,Oaxaca,4561.2,549,2504098.8,False
+4659290,"Taquete plástico 1/4"" bolsa 100",Ferretería,Comercializadora del Golfo,Veracruz,7123.0,289,2058547.0,False
+3012463,Taladro percutor 800 W,Herramienta,Ferremayoreo del Centro,Toluca,1974.42,1236,2440383.12,False
+4319278,Sellador 5x1 19 L,Acabados,Abastecedora Oaxaqueña,Oaxaca,997.88,1039,1036797.32,False
+9842000,Arnés de cuerpo completo 1 anillo,Seguridad,Materiales del Valle,Puebla,1794.87,854,1532818.98,False

@@ -1,0 +1,690 @@
+﻿mes_alta,Proveedor,altas
+2023-01,Abastecedora Oaxaqueña,6
+2023-01,Aceros del Bajío,3
+2023-01,Comercializadora del Golfo,3
+2023-01,Distribuciones Sonorenses,1
+2023-01,Distribuidora Norteña,6
+2023-01,Eléctrica Central,2
+2023-01,Ferremayoreo del Centro,1
+2023-01,Grupo Constructor Lagunero,5
+2023-01,Grupo Ferretero Occidente,9
+2023-01,Herrajes y Tornillería Pacífico,4
+2023-01,Materiales Huasteca,7
+2023-01,Materiales del Valle,6
+2023-01,Proveedora Fronteriza,1
+2023-01,Suministros Peninsulares,4
+2023-02,Abastecedora Oaxaqueña,2
+2023-02,Aceros del Bajío,2
+2023-02,Comercializadora del Golfo,4
+2023-02,Distribuciones Sonorenses,6
+2023-02,Distribuidora Norteña,4
+2023-02,Eléctrica Central,1
+2023-02,Ferremayoreo del Centro,6
+2023-02,Grupo Constructor Lagunero,3
+2023-02,Grupo Ferretero Occidente,5
+2023-02,Herrajes y Tornillería Pacífico,5
+2023-02,Insumos Industriales de Querétaro,8
+2023-02,Materiales Huasteca,3
+2023-02,Materiales del Valle,1
+2023-02,Proveedora Fronteriza,4
+2023-02,Suministros Peninsulares,4
+2023-03,Abastecedora Oaxaqueña,5
+2023-03,Aceros del Bajío,4
+2023-03,Comercializadora del Golfo,1
+2023-03,Distribuciones Sonorenses,2
+2023-03,Distribuidora Norteña,1
+2023-03,Eléctrica Central,4
+2023-03,Ferremayoreo del Centro,10
+2023-03,Grupo Constructor Lagunero,3
+2023-03,Grupo Ferretero Occidente,2
+2023-03,Herrajes y Tornillería Pacífico,2
+2023-03,Insumos Industriales de Querétaro,5
+2023-03,Materiales Huasteca,2
+2023-03,Materiales del Valle,4
+2023-03,Proveedora Fronteriza,3
+2023-03,Suministros Peninsulares,3
+2023-04,Abastecedora Oaxaqueña,4
+2023-04,Aceros del Bajío,2
+2023-04,Comercializadora del Golfo,5
+2023-04,Distribuciones Sonorenses,5
+2023-04,Distribuidora Norteña,2
+2023-04,Eléctrica Central,3
+2023-04,Ferremayoreo del Centro,4
+2023-04,Grupo Constructor Lagunero,5
+2023-04,Grupo Ferretero Occidente,4
+2023-04,Herrajes y Tornillería Pacífico,2
+2023-04,Insumos Industriales de Querétaro,5
+2023-04,Materiales Huasteca,3
+2023-04,Materiales del Valle,3
+2023-04,Proveedora Fronteriza,1
+2023-04,Suministros Peninsulares,3
+2023-05,Abastecedora Oaxaqueña,6
+2023-05,Aceros del Bajío,4
+2023-05,Comercializadora del Golfo,3
+2023-05,Distribuciones Sonorenses,5
+2023-05,Distribuidora Norteña,6
+2023-05,Eléctrica Central,1
+2023-05,Ferremayoreo del Centro,4
+2023-05,Grupo Constructor Lagunero,2
+2023-05,Grupo Ferretero Occidente,6
+2023-05,Herrajes y Tornillería Pacífico,1
+2023-05,Insumos Industriales de Querétaro,2
+2023-05,Materiales Huasteca,3
+2023-05,Materiales del Valle,1
+2023-05,Proveedora Fronteriza,5
+2023-05,Suministros Peninsulares,1
+2023-06,Abastecedora Oaxaqueña,6
+2023-06,Aceros del Bajío,2
+2023-06,Comercializadora del Golfo,3
+2023-06,Distribuciones Sonorenses,3
+2023-06,Distribuidora Norteña,4
+2023-06,Eléctrica Central,6
+2023-06,Ferremayoreo del Centro,2
+2023-06,Grupo Constructor Lagunero,8
+2023-06,Grupo Ferretero Occidente,6
+2023-06,Herrajes y Tornillería Pacífico,2
+2023-06,Insumos Industriales de Querétaro,5
+2023-06,Materiales Huasteca,2
+2023-06,Materiales del Valle,3
+2023-06,Proveedora Fronteriza,4
+2023-06,Suministros Peninsulares,2
+2023-07,Abastecedora Oaxaqueña,3
+2023-07,Aceros del Bajío,4
+2023-07,Comercializadora del Golfo,2
+2023-07,Distribuciones Sonorenses,4
+2023-07,Distribuidora Norteña,7
+2023-07,Eléctrica Central,7
+2023-07,Ferremayoreo del Centro,2
+2023-07,Grupo Constructor Lagunero,2
+2023-07,Grupo Ferretero Occidente,2
+2023-07,Herrajes y Tornillería Pacífico,10
+2023-07,Insumos Industriales de Querétaro,2
+2023-07,Materiales Huasteca,2
+2023-07,Materiales del Valle,3
+2023-07,Proveedora Fronteriza,6
+2023-07,Suministros Peninsulares,1
+2023-08,Abastecedora Oaxaqueña,3
+2023-08,Aceros del Bajío,3
+2023-08,Comercializadora del Golfo,6
+2023-08,Distribuciones Sonorenses,5
+2023-08,Distribuidora Norteña,5
+2023-08,Eléctrica Central,3
+2023-08,Ferremayoreo del Centro,2
+2023-08,Grupo Constructor Lagunero,3
+2023-08,Grupo Ferretero Occidente,6
+2023-08,Herrajes y Tornillería Pacífico,3
+2023-08,Insumos Industriales de Querétaro,6
+2023-08,Materiales Huasteca,4
+2023-08,Materiales del Valle,4
+2023-08,Proveedora Fronteriza,1
+2023-08,Suministros Peninsulares,1
+2023-09,Abastecedora Oaxaqueña,2
+2023-09,Aceros del Bajío,2
+2023-09,Comercializadora del Golfo,4
+2023-09,Distribuciones Sonorenses,6
+2023-09,Distribuidora Norteña,5
+2023-09,Eléctrica Central,3
+2023-09,Ferremayoreo del Centro,4
+2023-09,Grupo Constructor Lagunero,4
+2023-09,Grupo Ferretero Occidente,5
+2023-09,Herrajes y Tornillería Pacífico,7
+2023-09,Insumos Industriales de Querétaro,1
+2023-09,Materiales Huasteca,2
+2023-09,Proveedora Fronteriza,5
+2023-09,Suministros Peninsulares,2
+2023-10,Abastecedora Oaxaqueña,4
+2023-10,Aceros del Bajío,2
+2023-10,Comercializadora del Golfo,4
+2023-10,Distribuciones Sonorenses,8
+2023-10,Distribuidora Norteña,5
+2023-10,Eléctrica Central,4
+2023-10,Ferremayoreo del Centro,3
+2023-10,Grupo Constructor Lagunero,3
+2023-10,Grupo Ferretero Occidente,3
+2023-10,Herrajes y Tornillería Pacífico,3
+2023-10,Insumos Industriales de Querétaro,7
+2023-10,Materiales Huasteca,3
+2023-10,Materiales del Valle,4
+2023-10,Proveedora Fronteriza,4
+2023-10,Suministros Peninsulares,5
+2023-11,Abastecedora Oaxaqueña,2
+2023-11,Aceros del Bajío,4
+2023-11,Comercializadora del Golfo,3
+2023-11,Distribuciones Sonorenses,6
+2023-11,Distribuidora Norteña,1
+2023-11,Ferremayoreo del Centro,1
+2023-11,Grupo Constructor Lagunero,4
+2023-11,Grupo Ferretero Occidente,4
+2023-11,Herrajes y Tornillería Pacífico,3
+2023-11,Insumos Industriales de Querétaro,1
+2023-11,Materiales Huasteca,3
+2023-11,Materiales del Valle,1
+2023-11,Proveedora Fronteriza,2
+2023-11,Suministros Peninsulares,3
+2023-12,Abastecedora Oaxaqueña,4
+2023-12,Aceros del Bajío,3
+2023-12,Comercializadora del Golfo,6
+2023-12,Distribuciones Sonorenses,3
+2023-12,Distribuidora Norteña,3
+2023-12,Eléctrica Central,3
+2023-12,Ferremayoreo del Centro,2
+2023-12,Grupo Constructor Lagunero,2
+2023-12,Grupo Ferretero Occidente,4
+2023-12,Herrajes y Tornillería Pacífico,4
+2023-12,Insumos Industriales de Querétaro,4
+2023-12,Materiales Huasteca,6
+2023-12,Proveedora Fronteriza,4
+2023-12,Suministros Peninsulares,3
+2024-01,Abastecedora Oaxaqueña,2
+2024-01,Aceros del Bajío,5
+2024-01,Comercializadora del Golfo,4
+2024-01,Distribuciones Sonorenses,1
+2024-01,Distribuidora Norteña,5
+2024-01,Eléctrica Central,5
+2024-01,Ferremayoreo del Centro,2
+2024-01,Grupo Constructor Lagunero,3
+2024-01,Grupo Ferretero Occidente,3
+2024-01,Herrajes y Tornillería Pacífico,3
+2024-01,Insumos Industriales de Querétaro,3
+2024-01,Materiales Huasteca,4
+2024-01,Materiales del Valle,2
+2024-01,Proveedora Fronteriza,3
+2024-01,Suministros Peninsulares,3
+2024-02,Aceros del Bajío,4
+2024-02,Comercializadora del Golfo,10
+2024-02,Distribuciones Sonorenses,4
+2024-02,Distribuidora Norteña,3
+2024-02,Eléctrica Central,2
+2024-02,Ferremayoreo del Centro,5
+2024-02,Grupo Constructor Lagunero,10
+2024-02,Grupo Ferretero Occidente,3
+2024-02,Herrajes y Tornillería Pacífico,2
+2024-02,Insumos Industriales de Querétaro,6
+2024-02,Materiales Huasteca,5
+2024-02,Materiales del Valle,5
+2024-02,Proveedora Fronteriza,6
+2024-02,Suministros Peninsulares,5
+2024-03,Abastecedora Oaxaqueña,3
+2024-03,Aceros del Bajío,5
+2024-03,Comercializadora del Golfo,1
+2024-03,Distribuciones Sonorenses,7
+2024-03,Distribuidora Norteña,6
+2024-03,Eléctrica Central,3
+2024-03,Ferremayoreo del Centro,8
+2024-03,Grupo Constructor Lagunero,5
+2024-03,Grupo Ferretero Occidente,4
+2024-03,Herrajes y Tornillería Pacífico,8
+2024-03,Insumos Industriales de Querétaro,1
+2024-03,Materiales Huasteca,3
+2024-03,Materiales del Valle,3
+2024-03,Proveedora Fronteriza,5
+2024-03,Suministros Peninsulares,2
+2024-04,Abastecedora Oaxaqueña,5
+2024-04,Aceros del Bajío,4
+2024-04,Comercializadora del Golfo,4
+2024-04,Distribuciones Sonorenses,2
+2024-04,Distribuidora Norteña,7
+2024-04,Eléctrica Central,5
+2024-04,Ferremayoreo del Centro,5
+2024-04,Grupo Constructor Lagunero,3
+2024-04,Grupo Ferretero Occidente,3
+2024-04,Herrajes y Tornillería Pacífico,3
+2024-04,Insumos Industriales de Querétaro,5
+2024-04,Materiales Huasteca,4
+2024-04,Materiales del Valle,2
+2024-04,Suministros Peninsulares,5
+2024-05,Abastecedora Oaxaqueña,4
+2024-05,Aceros del Bajío,2
+2024-05,Comercializadora del Golfo,5
+2024-05,Distribuciones Sonorenses,4
+2024-05,Distribuidora Norteña,4
+2024-05,Eléctrica Central,4
+2024-05,Ferremayoreo del Centro,1
+2024-05,Grupo Constructor Lagunero,1
+2024-05,Grupo Ferretero Occidente,4
+2024-05,Herrajes y Tornillería Pacífico,1
+2024-05,Insumos Industriales de Querétaro,3
+2024-05,Materiales Huasteca,2
+2024-05,Materiales del Valle,4
+2024-05,Proveedora Fronteriza,4
+2024-05,Suministros Peninsulares,4
+2024-06,Abastecedora Oaxaqueña,4
+2024-06,Aceros del Bajío,6
+2024-06,Comercializadora del Golfo,4
+2024-06,Distribuciones Sonorenses,7
+2024-06,Distribuidora Norteña,4
+2024-06,Eléctrica Central,4
+2024-06,Ferremayoreo del Centro,5
+2024-06,Grupo Constructor Lagunero,6
+2024-06,Grupo Ferretero Occidente,3
+2024-06,Herrajes y Tornillería Pacífico,1
+2024-06,Insumos Industriales de Querétaro,6
+2024-06,Materiales del Valle,3
+2024-06,Proveedora Fronteriza,4
+2024-06,Suministros Peninsulares,5
+2024-07,Abastecedora Oaxaqueña,5
+2024-07,Aceros del Bajío,3
+2024-07,Comercializadora del Golfo,4
+2024-07,Distribuciones Sonorenses,4
+2024-07,Distribuidora Norteña,5
+2024-07,Eléctrica Central,4
+2024-07,Ferremayoreo del Centro,2
+2024-07,Grupo Constructor Lagunero,3
+2024-07,Grupo Ferretero Occidente,1
+2024-07,Herrajes y Tornillería Pacífico,5
+2024-07,Insumos Industriales de Querétaro,3
+2024-07,Materiales Huasteca,3
+2024-07,Materiales del Valle,4
+2024-07,Proveedora Fronteriza,5
+2024-07,Suministros Peninsulares,3
+2024-08,Aceros del Bajío,5
+2024-08,Comercializadora del Golfo,2
+2024-08,Distribuciones Sonorenses,5
+2024-08,Distribuidora Norteña,1
+2024-08,Eléctrica Central,4
+2024-08,Ferremayoreo del Centro,3
+2024-08,Grupo Constructor Lagunero,4
+2024-08,Grupo Ferretero Occidente,1
+2024-08,Herrajes y Tornillería Pacífico,1
+2024-08,Insumos Industriales de Querétaro,4
+2024-08,Materiales Huasteca,4
+2024-08,Materiales del Valle,3
+2024-08,Suministros Peninsulares,2
+2024-09,Abastecedora Oaxaqueña,3
+2024-09,Aceros del Bajío,2
+2024-09,Comercializadora del Golfo,9
+2024-09,Distribuciones Sonorenses,1
+2024-09,Distribuidora Norteña,3
+2024-09,Eléctrica Central,2
+2024-09,Ferremayoreo del Centro,3
+2024-09,Grupo Constructor Lagunero,3
+2024-09,Grupo Ferretero Occidente,6
+2024-09,Herrajes y Tornillería Pacífico,5
+2024-09,Insumos Industriales de Querétaro,2
+2024-09,Materiales Huasteca,1
+2024-09,Materiales del Valle,5
+2024-09,Suministros Peninsulares,5
+2024-10,Abastecedora Oaxaqueña,1
+2024-10,Aceros del Bajío,3
+2024-10,Comercializadora del Golfo,5
+2024-10,Distribuciones Sonorenses,1
+2024-10,Distribuidora Norteña,8
+2024-10,Eléctrica Central,3
+2024-10,Ferremayoreo del Centro,2
+2024-10,Grupo Constructor Lagunero,3
+2024-10,Grupo Ferretero Occidente,2
+2024-10,Herrajes y Tornillería Pacífico,2
+2024-10,Insumos Industriales de Querétaro,4
+2024-10,Materiales Huasteca,5
+2024-10,Materiales del Valle,3
+2024-10,Proveedora Fronteriza,3
+2024-10,Suministros Peninsulares,3
+2024-11,Abastecedora Oaxaqueña,6
+2024-11,Aceros del Bajío,5
+2024-11,Comercializadora del Golfo,1
+2024-11,Distribuciones Sonorenses,6
+2024-11,Distribuidora Norteña,4
+2024-11,Eléctrica Central,3
+2024-11,Ferremayoreo del Centro,5
+2024-11,Grupo Constructor Lagunero,2
+2024-11,Grupo Ferretero Occidente,1
+2024-11,Herrajes y Tornillería Pacífico,2
+2024-11,Insumos Industriales de Querétaro,5
+2024-11,Materiales Huasteca,3
+2024-11,Materiales del Valle,1
+2024-11,Proveedora Fronteriza,1
+2024-11,Suministros Peninsulares,3
+2024-12,Abastecedora Oaxaqueña,7
+2024-12,Aceros del Bajío,2
+2024-12,Comercializadora del Golfo,3
+2024-12,Distribuciones Sonorenses,5
+2024-12,Distribuidora Norteña,4
+2024-12,Eléctrica Central,5
+2024-12,Ferremayoreo del Centro,5
+2024-12,Grupo Constructor Lagunero,3
+2024-12,Grupo Ferretero Occidente,3
+2024-12,Herrajes y Tornillería Pacífico,3
+2024-12,Insumos Industriales de Querétaro,4
+2024-12,Materiales Huasteca,3
+2024-12,Materiales del Valle,3
+2024-12,Proveedora Fronteriza,3
+2024-12,Suministros Peninsulares,1
+2025-01,Abastecedora Oaxaqueña,4
+2025-01,Aceros del Bajío,5
+2025-01,Comercializadora del Golfo,1
+2025-01,Distribuciones Sonorenses,7
+2025-01,Distribuidora Norteña,3
+2025-01,Eléctrica Central,3
+2025-01,Ferremayoreo del Centro,4
+2025-01,Grupo Constructor Lagunero,4
+2025-01,Grupo Ferretero Occidente,6
+2025-01,Herrajes y Tornillería Pacífico,3
+2025-01,Insumos Industriales de Querétaro,6
+2025-01,Materiales Huasteca,2
+2025-01,Materiales del Valle,5
+2025-01,Proveedora Fronteriza,4
+2025-01,Suministros Peninsulares,2
+2025-02,Abastecedora Oaxaqueña,4
+2025-02,Aceros del Bajío,1
+2025-02,Comercializadora del Golfo,2
+2025-02,Distribuciones Sonorenses,8
+2025-02,Distribuidora Norteña,4
+2025-02,Eléctrica Central,8
+2025-02,Ferremayoreo del Centro,6
+2025-02,Grupo Constructor Lagunero,8
+2025-02,Grupo Ferretero Occidente,4
+2025-02,Herrajes y Tornillería Pacífico,5
+2025-02,Insumos Industriales de Querétaro,1
+2025-02,Materiales Huasteca,1
+2025-02,Materiales del Valle,9
+2025-02,Proveedora Fronteriza,3
+2025-02,Suministros Peninsulares,1
+2025-03,Abastecedora Oaxaqueña,8
+2025-03,Aceros del Bajío,2
+2025-03,Comercializadora del Golfo,4
+2025-03,Distribuciones Sonorenses,3
+2025-03,Distribuidora Norteña,5
+2025-03,Eléctrica Central,5
+2025-03,Ferremayoreo del Centro,5
+2025-03,Grupo Constructor Lagunero,1
+2025-03,Grupo Ferretero Occidente,5
+2025-03,Herrajes y Tornillería Pacífico,2
+2025-03,Insumos Industriales de Querétaro,3
+2025-03,Materiales Huasteca,4
+2025-03,Materiales del Valle,5
+2025-03,Proveedora Fronteriza,5
+2025-03,Suministros Peninsulares,3
+2025-04,Abastecedora Oaxaqueña,4
+2025-04,Aceros del Bajío,6
+2025-04,Comercializadora del Golfo,6
+2025-04,Distribuciones Sonorenses,3
+2025-04,Distribuidora Norteña,6
+2025-04,Eléctrica Central,5
+2025-04,Ferremayoreo del Centro,4
+2025-04,Grupo Constructor Lagunero,4
+2025-04,Grupo Ferretero Occidente,2
+2025-04,Herrajes y Tornillería Pacífico,6
+2025-04,Insumos Industriales de Querétaro,3
+2025-04,Materiales Huasteca,6
+2025-04,Materiales del Valle,5
+2025-04,Proveedora Fronteriza,4
+2025-04,Suministros Peninsulares,6
+2025-05,Abastecedora Oaxaqueña,1
+2025-05,Aceros del Bajío,3
+2025-05,Comercializadora del Golfo,7
+2025-05,Distribuciones Sonorenses,4
+2025-05,Distribuidora Norteña,2
+2025-05,Eléctrica Central,2
+2025-05,Ferremayoreo del Centro,3
+2025-05,Grupo Constructor Lagunero,1
+2025-05,Grupo Ferretero Occidente,3
+2025-05,Herrajes y Tornillería Pacífico,4
+2025-05,Insumos Industriales de Querétaro,3
+2025-05,Materiales Huasteca,4
+2025-05,Materiales del Valle,2
+2025-05,Proveedora Fronteriza,7
+2025-05,Suministros Peninsulares,2
+2025-06,Abastecedora Oaxaqueña,3
+2025-06,Aceros del Bajío,4
+2025-06,Comercializadora del Golfo,7
+2025-06,Distribuciones Sonorenses,3
+2025-06,Distribuidora Norteña,3
+2025-06,Eléctrica Central,5
+2025-06,Ferremayoreo del Centro,2
+2025-06,Grupo Constructor Lagunero,1
+2025-06,Grupo Ferretero Occidente,4
+2025-06,Herrajes y Tornillería Pacífico,4
+2025-06,Insumos Industriales de Querétaro,4
+2025-06,Materiales Huasteca,5
+2025-06,Materiales del Valle,4
+2025-06,Proveedora Fronteriza,4
+2025-06,Suministros Peninsulares,7
+2025-07,Abastecedora Oaxaqueña,1
+2025-07,Aceros del Bajío,6
+2025-07,Comercializadora del Golfo,3
+2025-07,Distribuciones Sonorenses,4
+2025-07,Distribuidora Norteña,4
+2025-07,Eléctrica Central,6
+2025-07,Ferremayoreo del Centro,2
+2025-07,Grupo Constructor Lagunero,6
+2025-07,Grupo Ferretero Occidente,4
+2025-07,Herrajes y Tornillería Pacífico,5
+2025-07,Insumos Industriales de Querétaro,9
+2025-07,Materiales Huasteca,6
+2025-07,Materiales del Valle,3
+2025-07,Proveedora Fronteriza,1
+2025-07,Suministros Peninsulares,3
+2025-08,Abastecedora Oaxaqueña,6
+2025-08,Aceros del Bajío,6
+2025-08,Comercializadora del Golfo,1
+2025-08,Distribuciones Sonorenses,5
+2025-08,Distribuidora Norteña,2
+2025-08,Eléctrica Central,2
+2025-08,Ferremayoreo del Centro,4
+2025-08,Grupo Constructor Lagunero,3
+2025-08,Grupo Ferretero Occidente,4
+2025-08,Herrajes y Tornillería Pacífico,1
+2025-08,Insumos Industriales de Querétaro,1
+2025-08,Materiales Huasteca,2
+2025-08,Materiales del Valle,2
+2025-08,Proveedora Fronteriza,5
+2025-08,Suministros Peninsulares,4
+2025-09,Abastecedora Oaxaqueña,4
+2025-09,Aceros del Bajío,2
+2025-09,Comercializadora del Golfo,5
+2025-09,Distribuciones Sonorenses,5
+2025-09,Distribuidora Norteña,3
+2025-09,Eléctrica Central,3
+2025-09,Ferremayoreo del Centro,6
+2025-09,Grupo Constructor Lagunero,3
+2025-09,Grupo Ferretero Occidente,3
+2025-09,Herrajes y Tornillería Pacífico,4
+2025-09,Insumos Industriales de Querétaro,3
+2025-09,Materiales Huasteca,5
+2025-09,Materiales del Valle,5
+2025-09,Proveedora Fronteriza,4
+2025-09,Suministros Peninsulares,4
+2025-10,Abastecedora Oaxaqueña,4
+2025-10,Aceros del Bajío,4
+2025-10,Comercializadora del Golfo,6
+2025-10,Distribuciones Sonorenses,1
+2025-10,Distribuidora Norteña,2
+2025-10,Eléctrica Central,6
+2025-10,Ferremayoreo del Centro,4
+2025-10,Grupo Constructor Lagunero,7
+2025-10,Grupo Ferretero Occidente,4
+2025-10,Insumos Industriales de Querétaro,6
+2025-10,Materiales Huasteca,2
+2025-10,Materiales del Valle,3
+2025-10,Proveedora Fronteriza,9
+2025-10,Suministros Peninsulares,5
+2025-11,Abastecedora Oaxaqueña,6
+2025-11,Aceros del Bajío,2
+2025-11,Comercializadora del Golfo,3
+2025-11,Distribuciones Sonorenses,4
+2025-11,Distribuidora Norteña,3
+2025-11,Eléctrica Central,2
+2025-11,Ferremayoreo del Centro,5
+2025-11,Grupo Constructor Lagunero,4
+2025-11,Grupo Ferretero Occidente,8
+2025-11,Herrajes y Tornillería Pacífico,3
+2025-11,Insumos Industriales de Querétaro,6
+2025-11,Materiales Huasteca,8
+2025-11,Materiales del Valle,3
+2025-11,Proveedora Fronteriza,4
+2025-11,Suministros Peninsulares,4
+2025-12,Abastecedora Oaxaqueña,1
+2025-12,Aceros del Bajío,4
+2025-12,Comercializadora del Golfo,4
+2025-12,Distribuciones Sonorenses,1
+2025-12,Distribuidora Norteña,2
+2025-12,Eléctrica Central,4
+2025-12,Ferremayoreo del Centro,1
+2025-12,Grupo Constructor Lagunero,2
+2025-12,Grupo Ferretero Occidente,4
+2025-12,Herrajes y Tornillería Pacífico,4
+2025-12,Insumos Industriales de Querétaro,3
+2025-12,Materiales Huasteca,2
+2025-12,Materiales del Valle,5
+2025-12,Proveedora Fronteriza,3
+2025-12,Suministros Peninsulares,2
+2026-01,Abastecedora Oaxaqueña,5
+2026-01,Comercializadora del Golfo,2
+2026-01,Distribuciones Sonorenses,4
+2026-01,Distribuidora Norteña,4
+2026-01,Eléctrica Central,5
+2026-01,Ferremayoreo del Centro,4
+2026-01,Grupo Constructor Lagunero,6
+2026-01,Grupo Ferretero Occidente,5
+2026-01,Herrajes y Tornillería Pacífico,3
+2026-01,Insumos Industriales de Querétaro,3
+2026-01,Materiales Huasteca,3
+2026-01,Materiales del Valle,3
+2026-01,Proveedora Fronteriza,3
+2026-02,Abastecedora Oaxaqueña,5
+2026-02,Aceros del Bajío,1
+2026-02,Comercializadora del Golfo,3
+2026-02,Distribuciones Sonorenses,5
+2026-02,Distribuidora Norteña,7
+2026-02,Eléctrica Central,9
+2026-02,Ferremayoreo del Centro,2
+2026-02,Grupo Constructor Lagunero,1
+2026-02,Grupo Ferretero Occidente,2
+2026-02,Herrajes y Tornillería Pacífico,5
+2026-02,Insumos Industriales de Querétaro,4
+2026-02,Materiales Huasteca,3
+2026-02,Materiales del Valle,4
+2026-02,Proveedora Fronteriza,4
+2026-02,Suministros Peninsulares,3
+2026-03,Abastecedora Oaxaqueña,6
+2026-03,Comercializadora del Golfo,3
+2026-03,Distribuciones Sonorenses,5
+2026-03,Distribuidora Norteña,5
+2026-03,Eléctrica Central,3
+2026-03,Ferremayoreo del Centro,6
+2026-03,Grupo Constructor Lagunero,4
+2026-03,Grupo Ferretero Occidente,1
+2026-03,Herrajes y Tornillería Pacífico,3
+2026-03,Insumos Industriales de Querétaro,2
+2026-03,Materiales Huasteca,2
+2026-03,Materiales del Valle,4
+2026-03,Proveedora Fronteriza,6
+2026-03,Suministros Peninsulares,1
+2026-04,Abastecedora Oaxaqueña,2
+2026-04,Aceros del Bajío,5
+2026-04,Comercializadora del Golfo,2
+2026-04,Distribuciones Sonorenses,3
+2026-04,Distribuidora Norteña,6
+2026-04,Eléctrica Central,2
+2026-04,Ferremayoreo del Centro,3
+2026-04,Grupo Constructor Lagunero,3
+2026-04,Grupo Ferretero Occidente,11
+2026-04,Herrajes y Tornillería Pacífico,3
+2026-04,Insumos Industriales de Querétaro,8
+2026-04,Materiales Huasteca,7
+2026-04,Materiales del Valle,1
+2026-04,Proveedora Fronteriza,6
+2026-04,Suministros Peninsulares,3
+2026-05,Abastecedora Oaxaqueña,2
+2026-05,Aceros del Bajío,1
+2026-05,Comercializadora del Golfo,4
+2026-05,Distribuciones Sonorenses,5
+2026-05,Distribuidora Norteña,2
+2026-05,Eléctrica Central,4
+2026-05,Ferremayoreo del Centro,4
+2026-05,Grupo Constructor Lagunero,5
+2026-05,Grupo Ferretero Occidente,4
+2026-05,Herrajes y Tornillería Pacífico,4
+2026-05,Insumos Industriales de Querétaro,4
+2026-05,Materiales Huasteca,7
+2026-05,Materiales del Valle,7
+2026-05,Proveedora Fronteriza,9
+2026-05,Suministros Peninsulares,1
+2026-06,Abastecedora Oaxaqueña,5
+2026-06,Comercializadora del Golfo,6
+2026-06,Distribuciones Sonorenses,4
+2026-06,Distribuidora Norteña,5
+2026-06,Eléctrica Central,3
+2026-06,Ferremayoreo del Centro,1
+2026-06,Grupo Constructor Lagunero,4
+2026-06,Grupo Ferretero Occidente,7
+2026-06,Herrajes y Tornillería Pacífico,3
+2026-06,Insumos Industriales de Querétaro,10
+2026-06,Materiales Huasteca,6
+2026-06,Materiales del Valle,4
+2026-06,Proveedora Fronteriza,2
+2026-06,Suministros Peninsulares,5
+2026-07,Abastecedora Oaxaqueña,5
+2026-07,Comercializadora del Golfo,7
+2026-07,Distribuciones Sonorenses,3
+2026-07,Distribuidora Norteña,5
+2026-07,Eléctrica Central,6
+2026-07,Ferremayoreo del Centro,4
+2026-07,Grupo Constructor Lagunero,1
+2026-07,Grupo Ferretero Occidente,2
+2026-07,Herrajes y Tornillería Pacífico,2
+2026-07,Insumos Industriales de Querétaro,3
+2026-07,Materiales Huasteca,4
+2026-07,Materiales del Valle,2
+2026-07,Proveedora Fronteriza,6
+2026-07,Suministros Peninsulares,5
+2026-08,Abastecedora Oaxaqueña,2
+2026-08,Aceros del Bajío,3
+2026-08,Comercializadora del Golfo,2
+2026-08,Distribuciones Sonorenses,3
+2026-08,Distribuidora Norteña,4
+2026-08,Eléctrica Central,4
+2026-08,Ferremayoreo del Centro,7
+2026-08,Grupo Constructor Lagunero,3
+2026-08,Grupo Ferretero Occidente,2
+2026-08,Herrajes y Tornillería Pacífico,5
+2026-08,Insumos Industriales de Querétaro,1
+2026-08,Materiales Huasteca,3
+2026-08,Materiales del Valle,4
+2026-08,Proveedora Fronteriza,3
+2026-08,Suministros Peninsulares,9
+2026-09,Abastecedora Oaxaqueña,3
+2026-09,Aceros del Bajío,5
+2026-09,Comercializadora del Golfo,6
+2026-09,Distribuciones Sonorenses,3
+2026-09,Distribuidora Norteña,3
+2026-09,Eléctrica Central,2
+2026-09,Ferremayoreo del Centro,3
+2026-09,Grupo Constructor Lagunero,6
+2026-09,Grupo Ferretero Occidente,2
+2026-09,Herrajes y Tornillería Pacífico,1
+2026-09,Insumos Industriales de Querétaro,4
+2026-09,Materiales Huasteca,2
+2026-09,Materiales del Valle,1
+2026-09,Proveedora Fronteriza,4
+2026-09,Suministros Peninsulares,4
+2026-10,Abastecedora Oaxaqueña,6
+2026-10,Aceros del Bajío,6
+2026-10,Comercializadora del Golfo,5
+2026-10,Distribuciones Sonorenses,5
+2026-10,Distribuidora Norteña,1
+2026-10,Eléctrica Central,4
+2026-10,Ferremayoreo del Centro,3
+2026-10,Grupo Constructor Lagunero,4
+2026-10,Grupo Ferretero Occidente,7
+2026-10,Herrajes y Tornillería Pacífico,8
+2026-10,Insumos Industriales de Querétaro,7
+2026-10,Materiales Huasteca,5
+2026-10,Materiales del Valle,3
+2026-10,Proveedora Fronteriza,5
+2026-10,Suministros Peninsulares,5
+2026-11,Abastecedora Oaxaqueña,3
+2026-11,Aceros del Bajío,3
+2026-11,Comercializadora del Golfo,3
+2026-11,Distribuciones Sonorenses,4
+2026-11,Distribuidora Norteña,4
+2026-11,Eléctrica Central,4
+2026-11,Ferremayoreo del Centro,4
+2026-11,Grupo Constructor Lagunero,3
+2026-11,Grupo Ferretero Occidente,3
+2026-11,Herrajes y Tornillería Pacífico,2
+2026-11,Insumos Industriales de Querétaro,4
+2026-11,Materiales Huasteca,5
+2026-11,Materiales del Valle,1
+2026-11,Proveedora Fronteriza,3
+2026-11,Suministros Peninsulares,2

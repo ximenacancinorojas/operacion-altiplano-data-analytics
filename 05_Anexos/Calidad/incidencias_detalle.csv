@@ -1,0 +1,430 @@
+﻿fila_excel,SKU,columna,valor_original,regla,tipo,severidad,semaforo
+99,1869073,Producto, Sellador 5x1 19 L,T02,Inconsistencia formal,Baja,Verde
+329,5210975,Producto,Chaleco reflejante verde  ,T02,Inconsistencia formal,Baja,Verde
+598,2465079,Producto,Casco  de seguridad clase E,T02,Inconsistencia formal,Baja,Verde
+814,6784154,Producto,Esmalte  alquidálico blanco 1 L,T02,Inconsistencia formal,Baja,Verde
+846,5805800,Producto,"Cadena  galvanizada 3/16"" m",T02,Inconsistencia formal,Baja,Verde
+848,4896254,Producto,"Cespol  flexible 1 1/2""",T02,Inconsistencia formal,Baja,Verde
+851,5728583,Producto,"Tubo  PVC 4"" 6 m",T02,Inconsistencia formal,Baja,Verde
+1204,1163526,Producto,Thinner estándar 1 L  ,T02,Inconsistencia formal,Baja,Verde
+1214,1958770,Producto,Block hueco  15x20x40,T02,Inconsistencia formal,Baja,Verde
+1278,2990294,Producto,Lámpara LED 18 W  ,T02,Inconsistencia formal,Baja,Verde
+1409,4355130,Producto,Juego  de desarmadores 12 pzs,T02,Inconsistencia formal,Baja,Verde
+1649,7724296,Producto,"Bisagra de acero 4""  ",T02,Inconsistencia formal,Baja,Verde
+1702,3825874,Producto,"Cespol flexible 1 1/2""  ",T02,Inconsistencia formal,Baja,Verde
+1798,1069198,Producto," Codo PVC 90° 4""",T02,Inconsistencia formal,Baja,Verde
+1930,8259871,Producto,Taladro percutor 650 W  ,T02,Inconsistencia formal,Baja,Verde
+1981,1799742,Producto, Pintura vinílica color 19 L,T02,Inconsistencia formal,Baja,Verde
+2005,1665437,Producto,Arena cernida m³  ,T02,Inconsistencia formal,Baja,Verde
+2036,7557909,Producto,Contacto  dúplex polarizado,T02,Inconsistencia formal,Baja,Verde
+2144,3396864,Producto, Lámpara LED 9 W,T02,Inconsistencia formal,Baja,Verde
+2531,6681330,Producto,"Taquete  plástico 1/4"" bolsa 100",T02,Inconsistencia formal,Baja,Verde
+138,6332126,Categoría,Ferretería ,T03,Inconsistencia formal,Baja,Verde
+149,4244593,Categoría, Eléctrico,T03,Inconsistencia formal,Baja,Verde
+203,5003257,Categoría, Acabados,T03,Inconsistencia formal,Baja,Verde
+241,4036550,Categoría,Acabados ,T03,Inconsistencia formal,Baja,Verde
+380,8095039,Categoría,Plomería  ,T03,Inconsistencia formal,Baja,Verde
+483,5624505,Categoría,Plomería ,T03,Inconsistencia formal,Baja,Verde
+587,8391046,Categoría,Ferretería ,T03,Inconsistencia formal,Baja,Verde
+695,5650707,Categoría, Seguridad,T03,Inconsistencia formal,Baja,Verde
+766,8857163,Categoría, Seguridad,T03,Inconsistencia formal,Baja,Verde
+797,1602534,Categoría, Eléctrico,T03,Inconsistencia formal,Baja,Verde
+983,8056432,Categoría, Construcción,T03,Inconsistencia formal,Baja,Verde
+1167,4167272,Categoría, Acabados,T03,Inconsistencia formal,Baja,Verde
+1238,1372385,Categoría,Ferretería  ,T03,Inconsistencia formal,Baja,Verde
+1341,9430404,Categoría, Herramienta,T03,Inconsistencia formal,Baja,Verde
+1392,8775611,Categoría, Ferretería,T03,Inconsistencia formal,Baja,Verde
+1467,7657089,Categoría, Plomería,T03,Inconsistencia formal,Baja,Verde
+1531,1218837,Categoría,Construcción  ,T03,Inconsistencia formal,Baja,Verde
+1549,4433905,Categoría, Herramienta,T03,Inconsistencia formal,Baja,Verde
+1591,3997251,Categoría,Eléctrico ,T03,Inconsistencia formal,Baja,Verde
+1809,2542270,Categoría, Acabados,T03,Inconsistencia formal,Baja,Verde
+1948,8568564,Categoría,Construcción  ,T03,Inconsistencia formal,Baja,Verde
+2369,1390706,Categoría,Eléctrico  ,T03,Inconsistencia formal,Baja,Verde
+2457,4565362,Categoría,Ferretería ,T03,Inconsistencia formal,Baja,Verde
+1165,1710879,Precio (MXN),,A04,Error confirmado,Alta,Rojo
+1667,4730216,Precio (MXN),,A04,Error confirmado,Alta,Rojo
+1925,8799119,Precio (MXN),,A04,Error confirmado,Alta,Rojo
+2572,2374147,Precio (MXN),,A04,Error confirmado,Alta,Rojo
+2617,1252630,Precio (MXN),,A04,Error confirmado,Alta,Rojo
+402,9063842,Ciudad,Oaxaca  ,T07,Inconsistencia formal,Baja,Verde
+492,1284385,Ciudad,Monterrey  ,T07,Inconsistencia formal,Baja,Verde
+572,5475453,Ciudad, Puebla,T07,Inconsistencia formal,Baja,Verde
+911,2202328,Ciudad, Toluca,T07,Inconsistencia formal,Baja,Verde
+1037,6461402,Ciudad,Hermosillo  ,T07,Inconsistencia formal,Baja,Verde
+1324,9913230,Ciudad,Toluca  ,T07,Inconsistencia formal,Baja,Verde
+1503,7537198,Ciudad,Ciudad de  México,T07,Inconsistencia formal,Baja,Verde
+1664,9559707,Ciudad, Querétaro,T07,Inconsistencia formal,Baja,Verde
+1700,5609921,Ciudad, Hermosillo,T07,Inconsistencia formal,Baja,Verde
+2147,5357755,Ciudad,Mazatlán ,T07,Inconsistencia formal,Baja,Verde
+2164,1869686,Ciudad, Toluca,T07,Inconsistencia formal,Baja,Verde
+2395,4566946,Ciudad,San  Luis Potosí,T07,Inconsistencia formal,Baja,Verde
+2398,2300249,Ciudad,León ,T07,Inconsistencia formal,Baja,Verde
+2403,4597271,Ciudad,San  Luis Potosí,T07,Inconsistencia formal,Baja,Verde
+2408,3925419,Ciudad,Mérida ,T07,Inconsistencia formal,Baja,Verde
+40,9351784,Fecha de alta,pendiente,A08,Error confirmado,Alta,Rojo
+148,1405081,Fecha de alta,N/D,A08,Error confirmado,Alta,Rojo
+398,2050961,Fecha de alta,,A08,Error confirmado,Alta,Rojo
+1147,8305394,Fecha de alta,pendiente,A08,Error confirmado,Alta,Rojo
+1614,1568130,Fecha de alta,,A08,Error confirmado,Alta,Rojo
+2042,4381465,Fecha de alta,,A08,Error confirmado,Alta,Rojo
+2149,3338694,Fecha de alta,,A08,Error confirmado,Alta,Rojo
+2482,6833530,Fecha de alta,pendiente,A08,Error confirmado,Alta,Rojo
+2526,4981257,Fecha de alta,N/D,A08,Error confirmado,Alta,Rojo
+2542,7437428,Fecha de alta,pendiente,A08,Error confirmado,Alta,Rojo
+17,7652891,Producto,Impermeabilizante acrílico 19 L,P01,Alerta,Media,Gris
+25,1552060,Producto,Arnés de cuerpo completo,P01,Alerta,Media,Gris
+301,8559378,Producto,Arena cerndia m³,P01,Alerta,Media,Gris
+354,3220697,Producto,"Codo PVCC 90° 2""",P01,Alerta,Media,Gris
+415,1349496,Producto,"Codo PVC 9° 2""",P01,Alerta,Media,Gris
+1094,2958222,Producto,Chaleco reflejante evrde,P01,Alerta,Media,Gris
+1391,1172855,Producto,Candado de latón 440 mm,P01,Alerta,Media,Gris
+1574,2708962,Producto,"Clavo estándar 3"" kkg",P01,Alerta,Media,Gris
+1745,4066916,Producto,Mortero 5 kg,P01,Alerta,Media,Gris
+1760,2023499,Producto,"Grvaa 3/4"" m³",P01,Alerta,Media,Gris
+1851,8124993,Producto,Impermeabilizante acrílico 5 añoos 19 L,P01,Alerta,Media,Gris
+2254,8455105,Producto,Grava 3/4 m³,P01,Alerta,Media,Gris
+2575,3044223,Producto,"Esmeriadora angular 4 1/2""",P01,Alerta,Media,Gris
+2607,4406794,Producto,"Clavo estándar 2 1/2 ""kg",P01,Alerta,Media,Gris
+101,4292896,Categoría,Herramieenta,C01,Inconsistencia formal,Media,Amarillo
+105,7257538,Categoría,Ferrettería,C01,Inconsistencia formal,Media,Amarillo
+129,5080540,Categoría,Plomeria,C01,Inconsistencia formal,Media,Amarillo
+138,6332126,Categoría,Ferretería ,C01,Inconsistencia formal,Media,Amarillo
+149,4244593,Categoría, Eléctrico,C01,Inconsistencia formal,Media,Amarillo
+160,7470506,Categoría,eléctrico,C01,Inconsistencia formal,Media,Amarillo
+203,5003257,Categoría, Acabados,C01,Inconsistencia formal,Media,Amarillo
+228,8185741,Categoría,ELÉCTRICO,C01,Inconsistencia formal,Media,Amarillo
+241,4036550,Categoría,Acabados ,C01,Inconsistencia formal,Media,Amarillo
+258,8889127,Categoría,Herramiennta,C01,Inconsistencia formal,Media,Amarillo
+290,9756236,Categoría,Ploería,C01,Inconsistencia formal,Media,Amarillo
+307,9453604,Categoría,Eléctrcio,C01,Inconsistencia formal,Media,Amarillo
+325,5093534,Categoría,Electrico,C01,Inconsistencia formal,Media,Amarillo
+365,5802921,Categoría,Herramiennta,C01,Inconsistencia formal,Media,Amarillo
+375,1949993,Categoría,seguridad,C01,Inconsistencia formal,Media,Amarillo
+380,8095039,Categoría,Plomería  ,C01,Inconsistencia formal,Media,Amarillo
+398,2050961,Categoría,Frretería,C01,Inconsistencia formal,Media,Amarillo
+447,7645374,Categoría,Elctrico,C01,Inconsistencia formal,Media,Amarillo
+467,9423489,Categoría,eléctrico,C01,Inconsistencia formal,Media,Amarillo
+483,5624505,Categoría,Plomería ,C01,Inconsistencia formal,Media,Amarillo
+496,3019017,Categoría,herramienta,C01,Inconsistencia formal,Media,Amarillo
+501,7117942,Categoría,FERRETERÍA,C01,Inconsistencia formal,Media,Amarillo
+520,9504833,Categoría,construcción,C01,Inconsistencia formal,Media,Amarillo
+529,1945046,Categoría,Plomeria,C01,Inconsistencia formal,Media,Amarillo
+545,6868717,Categoría,seguridad,C01,Inconsistencia formal,Media,Amarillo
+587,8391046,Categoría,Ferretería ,C01,Inconsistencia formal,Media,Amarillo
+662,3205785,Categoría,Ploemría,C01,Inconsistencia formal,Media,Amarillo
+695,5650707,Categoría, Seguridad,C01,Inconsistencia formal,Media,Amarillo
+746,1276621,Categoría,construcción,C01,Inconsistencia formal,Media,Amarillo
+759,4266506,Categoría,plomería,C01,Inconsistencia formal,Media,Amarillo
+766,8857163,Categoría, Seguridad,C01,Inconsistencia formal,Media,Amarillo
+797,1602534,Categoría, Eléctrico,C01,Inconsistencia formal,Media,Amarillo
+804,3982403,Categoría,Aabados,C01,Inconsistencia formal,Media,Amarillo
+841,8442972,Categoría,Constucción,C01,Inconsistencia formal,Media,Amarillo
+927,2455737,Categoría,Cosntrucción,C01,Inconsistencia formal,Media,Amarillo
+983,8056432,Categoría, Construcción,C01,Inconsistencia formal,Media,Amarillo
+1020,8838561,Categoría,Ferreteria,C01,Inconsistencia formal,Media,Amarillo
+1026,2814023,Categoría,Construccion,C01,Inconsistencia formal,Media,Amarillo
+1037,6461402,Categoría,acabados,C01,Inconsistencia formal,Media,Amarillo
+1044,6272861,Categoría,plomería,C01,Inconsistencia formal,Media,Amarillo
+1058,9909278,Categoría,ACABADOS,C01,Inconsistencia formal,Media,Amarillo
+1165,1710879,Categoría,PLOMERÍA,C01,Inconsistencia formal,Media,Amarillo
+1167,4167272,Categoría, Acabados,C01,Inconsistencia formal,Media,Amarillo
+1222,5408112,Categoría,HERRAMIENTA,C01,Inconsistencia formal,Media,Amarillo
+1238,1372385,Categoría,Ferretería  ,C01,Inconsistencia formal,Media,Amarillo
+1293,1144809,Categoría,Consstrucción,C01,Inconsistencia formal,Media,Amarillo
+1304,4696311,Categoría,eléctrico,C01,Inconsistencia formal,Media,Amarillo
+1341,9430404,Categoría, Herramienta,C01,Inconsistencia formal,Media,Amarillo
+1380,1084065,Categoría,SEGURIDAD,C01,Inconsistencia formal,Media,Amarillo
+1388,7661605,Categoría,ACABADOS,C01,Inconsistencia formal,Media,Amarillo
+1392,8775611,Categoría, Ferretería,C01,Inconsistencia formal,Media,Amarillo
+1426,7626900,Categoría,ACABADOS,C01,Inconsistencia formal,Media,Amarillo
+1467,7657089,Categoría, Plomería,C01,Inconsistencia formal,Media,Amarillo
+1486,7666898,Categoría,Construccion,C01,Inconsistencia formal,Media,Amarillo
+1521,9968460,Categoría,acabados,C01,Inconsistencia formal,Media,Amarillo
+1531,1218837,Categoría,Construcción  ,C01,Inconsistencia formal,Media,Amarillo
+1549,4433905,Categoría, Herramienta,C01,Inconsistencia formal,Media,Amarillo
+1553,6065763,Categoría,plomería,C01,Inconsistencia formal,Media,Amarillo
+1558,4118520,Categoría,CONSTRUCCIÓN,C01,Inconsistencia formal,Media,Amarillo
+1591,3997251,Categoría,Eléctrico ,C01,Inconsistencia formal,Media,Amarillo
+1629,1485035,Categoría,HERRAMIENTA,C01,Inconsistencia formal,Media,Amarillo
+1653,3440646,Categoría,Acbados,C01,Inconsistencia formal,Media,Amarillo
+1662,1242816,Categoría,Acabaods,C01,Inconsistencia formal,Media,Amarillo
+1708,5162923,Categoría,Elétcrico,C01,Inconsistencia formal,Media,Amarillo
+1755,8339943,Categoría,Construucción,C01,Inconsistencia formal,Media,Amarillo
+1807,5795569,Categoría,Acabaados,C01,Inconsistencia formal,Media,Amarillo
+1809,2542270,Categoría, Acabados,C01,Inconsistencia formal,Media,Amarillo
+1828,9700530,Categoría,FERRETERÍA,C01,Inconsistencia formal,Media,Amarillo
+1889,7514820,Categoría,Construccion,C01,Inconsistencia formal,Media,Amarillo
+1910,5411547,Categoría,Plomeria,C01,Inconsistencia formal,Media,Amarillo
+1917,7362792,Categoría,Construccion,C01,Inconsistencia formal,Media,Amarillo
+1919,3277376,Categoría,Hreramienta,C01,Inconsistencia formal,Media,Amarillo
+1938,1550798,Categoría,PLOMERÍA,C01,Inconsistencia formal,Media,Amarillo
+1948,8568564,Categoría,Construcción  ,C01,Inconsistencia formal,Media,Amarillo
+1981,1799742,Categoría,Acaados,C01,Inconsistencia formal,Media,Amarillo
+1996,2572247,Categoría,Constrcución,C01,Inconsistencia formal,Media,Amarillo
+1999,6019598,Categoría,Construccion,C01,Inconsistencia formal,Media,Amarillo
+2049,5493103,Categoría,Constrrucción,C01,Inconsistencia formal,Media,Amarillo
+2071,8617473,Categoría,Ferretera,C01,Inconsistencia formal,Media,Amarillo
+2345,2334721,Categoría,Herrammienta,C01,Inconsistencia formal,Media,Amarillo
+2350,8784125,Categoría,Seguuridad,C01,Inconsistencia formal,Media,Amarillo
+2369,1390706,Categoría,Eléctrico  ,C01,Inconsistencia formal,Media,Amarillo
+2403,4597271,Categoría,CONSTRUCCIÓN,C01,Inconsistencia formal,Media,Amarillo
+2453,7130966,Categoría,HERRAMIENTA,C01,Inconsistencia formal,Media,Amarillo
+2457,4565362,Categoría,Ferretería ,C01,Inconsistencia formal,Media,Amarillo
+2502,7310847,Categoría,PLOMERÍA,C01,Inconsistencia formal,Media,Amarillo
+2537,9191579,Categoría,Electrico,C01,Inconsistencia formal,Media,Amarillo
+2561,8115663,Categoría,Segurridad,C01,Inconsistencia formal,Media,Amarillo
+2568,1152198,Categoría,eléctrico,C01,Inconsistencia formal,Media,Amarillo
+24,2513370,Ciudad,GDL,G01,Inconsistencia formal,Media,Amarillo
+29,3782531,Ciudad,GDL,G01,Inconsistencia formal,Media,Amarillo
+64,3155643,Ciudad,Montterrey,G01,Inconsistencia formal,Media,Amarillo
+88,2319433,Ciudad,S.L.P.,G01,Inconsistencia formal,Media,Amarillo
+91,4243993,Ciudad,Mazatlan,G01,Inconsistencia formal,Media,Amarillo
+152,5394743,Ciudad,Oaxaca de Juárez,G01,Inconsistencia formal,Media,Amarillo
+159,6955519,Ciudad,Tol.,G01,Inconsistencia formal,Media,Amarillo
+161,7034518,Ciudad,SAN LUIS POTOSÍ,G01,Inconsistencia formal,Media,Amarillo
+171,3357819,Ciudad,Mérdia,G01,Inconsistencia formal,Media,Amarillo
+172,7584750,Ciudad,PUEBLA,G01,Inconsistencia formal,Media,Amarillo
+176,1950131,Ciudad,Guadlaajara,G01,Inconsistencia formal,Media,Amarillo
+206,2651573,Ciudad,TJ,G01,Inconsistencia formal,Media,Amarillo
+232,4797954,Ciudad,Ciudad de Mexico,G01,Inconsistencia formal,Media,Amarillo
+233,8846362,Ciudad,Guuadalajara,G01,Inconsistencia formal,Media,Amarillo
+254,6757376,Ciudad,Mazatlan Sin.,G01,Inconsistencia formal,Media,Amarillo
+264,1484225,Ciudad,Méida,G01,Inconsistencia formal,Media,Amarillo
+285,3983611,Ciudad,Trc,G01,Inconsistencia formal,Media,Amarillo
+310,5392651,Ciudad,Lóen,G01,Inconsistencia formal,Media,Amarillo
+320,5763723,Ciudad,torreón,G01,Inconsistencia formal,Media,Amarillo
+342,8622446,Ciudad,HERMOSILLO,G01,Inconsistencia formal,Media,Amarillo
+362,4350207,Ciudad,TIJUANA,G01,Inconsistencia formal,Media,Amarillo
+367,3809500,Ciudad,Hermosilo,G01,Inconsistencia formal,Media,Amarillo
+402,9063842,Ciudad,Oaxaca  ,G01,Inconsistencia formal,Media,Amarillo
+419,7035600,Ciudad,Leon,G01,Inconsistencia formal,Media,Amarillo
+421,9653786,Ciudad,San Luis Pootsí,G01,Inconsistencia formal,Media,Amarillo
+433,4828417,Ciudad,veracruz,G01,Inconsistencia formal,Media,Amarillo
+492,1284385,Ciudad,Monterrey  ,G01,Inconsistencia formal,Media,Amarillo
+535,1441631,Ciudad,TIJUANA,G01,Inconsistencia formal,Media,Amarillo
+559,5654484,Ciudad,oaxaca,G01,Inconsistencia formal,Media,Amarillo
+572,5475453,Ciudad, Puebla,G01,Inconsistencia formal,Media,Amarillo
+641,3921251,Ciudad,Mazatlan Sin.,G01,Inconsistencia formal,Media,Amarillo
+646,8990961,Ciudad,Gdl.,G01,Inconsistencia formal,Media,Amarillo
+653,3591013,Ciudad,Oaaxca,G01,Inconsistencia formal,Media,Amarillo
+682,2207500,Ciudad,Gudalajara,G01,Inconsistencia formal,Media,Amarillo
+695,5650707,Ciudad,TOLUCA,G01,Inconsistencia formal,Media,Amarillo
+736,3588487,Ciudad,SAN LUIS POTOSÍ,G01,Inconsistencia formal,Media,Amarillo
+757,3657824,Ciudad,Toreon,G01,Inconsistencia formal,Media,Amarillo
+775,3683193,Ciudad,VERACRUZ,G01,Inconsistencia formal,Media,Amarillo
+800,2323795,Ciudad,querétaro,G01,Inconsistencia formal,Media,Amarillo
+820,6086194,Ciudad,Tijuna,G01,Inconsistencia formal,Media,Amarillo
+843,4240999,Ciudad,MONTERREY,G01,Inconsistencia formal,Media,Amarillo
+846,5805800,Ciudad,San LLuis Potosí,G01,Inconsistencia formal,Media,Amarillo
+852,7241255,Ciudad,Pue.,G01,Inconsistencia formal,Media,Amarillo
+862,7027420,Ciudad,Mazatlan,G01,Inconsistencia formal,Media,Amarillo
+911,2202328,Ciudad, Toluca,G01,Inconsistencia formal,Media,Amarillo
+942,7167332,Ciudad,Mty,G01,Inconsistencia formal,Media,Amarillo
+1014,3274434,Ciudad,guadalajara,G01,Inconsistencia formal,Media,Amarillo
+1027,3074434,Ciudad,SAN LUIS POTOSÍ,G01,Inconsistencia formal,Media,Amarillo
+1037,6461402,Ciudad,Hermosillo  ,G01,Inconsistencia formal,Media,Amarillo
+1071,9541085,Ciudad,Monterry,G01,Inconsistencia formal,Media,Amarillo
+1088,7023319,Ciudad,Tol.,G01,Inconsistencia formal,Media,Amarillo
+1092,3487469,Ciudad,guadalajara,G01,Inconsistencia formal,Media,Amarillo
+1096,7332835,Ciudad,hermosillo,G01,Inconsistencia formal,Media,Amarillo
+1109,2416754,Ciudad,TORREÓN,G01,Inconsistencia formal,Media,Amarillo
+1112,8429929,Ciudad,TJ,G01,Inconsistencia formal,Media,Amarillo
+1126,6109238,Ciudad,Qeurétaro,G01,Inconsistencia formal,Media,Amarillo
+1175,2064454,Ciudad,guadalajara,G01,Inconsistencia formal,Media,Amarillo
+1306,4306646,Ciudad,oaxaca,G01,Inconsistencia formal,Media,Amarillo
+1315,6967959,Ciudad,TORREÓN,G01,Inconsistencia formal,Media,Amarillo
+1316,1671914,Ciudad,tijuana,G01,Inconsistencia formal,Media,Amarillo
+1324,9913230,Ciudad,Toluca  ,G01,Inconsistencia formal,Media,Amarillo
+1396,3984596,Ciudad,Guadalajaar,G01,Inconsistencia formal,Media,Amarillo
+1503,7537198,Ciudad,Ciudad de  México,G01,Inconsistencia formal,Media,Amarillo
+1508,7685446,Ciudad,oaxaca,G01,Inconsistencia formal,Media,Amarillo
+1536,5192705,Ciudad,Toreon,G01,Inconsistencia formal,Media,Amarillo
+1544,1645784,Ciudad,Tolúca,G01,Inconsistencia formal,Media,Amarillo
+1581,7458728,Ciudad,tijuana,G01,Inconsistencia formal,Media,Amarillo
+1616,7396772,Ciudad,Maazatlán,G01,Inconsistencia formal,Media,Amarillo
+1664,9559707,Ciudad, Querétaro,G01,Inconsistencia formal,Media,Amarillo
+1671,4422516,Ciudad,monterrey,G01,Inconsistencia formal,Media,Amarillo
+1700,5609921,Ciudad, Hermosillo,G01,Inconsistencia formal,Media,Amarillo
+1707,1438738,Ciudad,monterrey,G01,Inconsistencia formal,Media,Amarillo
+1711,3444562,Ciudad,CDMX,G01,Inconsistencia formal,Media,Amarillo
+1734,3632852,Ciudad,guadalajara,G01,Inconsistencia formal,Media,Amarillo
+1736,8170767,Ciudad,Leon,G01,Inconsistencia formal,Media,Amarillo
+1779,2918498,Ciudad,Mnterrey,G01,Inconsistencia formal,Media,Amarillo
+1842,2924049,Ciudad,Lein,G01,Inconsistencia formal,Media,Amarillo
+1861,7866919,Ciudad,Ciudad de Mexico,G01,Inconsistencia formal,Media,Amarillo
+1863,9576334,Ciudad,Monterrrey,G01,Inconsistencia formal,Media,Amarillo
+1903,6363208,Ciudad,Queréatro,G01,Inconsistencia formal,Media,Amarillo
+1930,8259871,Ciudad,tijuana,G01,Inconsistencia formal,Media,Amarillo
+1938,1550798,Ciudad,Ver.,G01,Inconsistencia formal,Media,Amarillo
+1949,9315184,Ciudad,San Luis Potosi,G01,Inconsistencia formal,Media,Amarillo
+2001,5486642,Ciudad,Guaadalajara,G01,Inconsistencia formal,Media,Amarillo
+2005,1665437,Ciudad,Oax,G01,Inconsistencia formal,Media,Amarillo
+2022,8004903,Ciudad,TIJUANA,G01,Inconsistencia formal,Media,Amarillo
+2036,7557909,Ciudad,Ciudad de Mexico,G01,Inconsistencia formal,Media,Amarillo
+2043,1746787,Ciudad,monterrey,G01,Inconsistencia formal,Media,Amarillo
+2044,4752292,Ciudad,HERMOSILLO,G01,Inconsistencia formal,Media,Amarillo
+2075,7705816,Ciudad,Hmo,G01,Inconsistencia formal,Media,Amarillo
+2100,5998570,Ciudad,GUADALAJARA,G01,Inconsistencia formal,Media,Amarillo
+2112,9666795,Ciudad,Hmo,G01,Inconsistencia formal,Media,Amarillo
+2147,5357755,Ciudad,Mazatlán ,G01,Inconsistencia formal,Media,Amarillo
+2164,1869686,Ciudad, Toluca,G01,Inconsistencia formal,Media,Amarillo
+2288,9700470,Ciudad,QUERÉTARO,G01,Inconsistencia formal,Media,Amarillo
+2327,5242157,Ciudad,San Luis Potosi,G01,Inconsistencia formal,Media,Amarillo
+2328,8005761,Ciudad,Torreon,G01,Inconsistencia formal,Media,Amarillo
+2336,6010848,Ciudad,MONTERREY,G01,Inconsistencia formal,Media,Amarillo
+2390,2864406,Ciudad,Mexico DF,G01,Inconsistencia formal,Media,Amarillo
+2395,4566946,Ciudad,San  Luis Potosí,G01,Inconsistencia formal,Media,Amarillo
+2398,2300249,Ciudad,León ,G01,Inconsistencia formal,Media,Amarillo
+2403,4597271,Ciudad,San  Luis Potosí,G01,Inconsistencia formal,Media,Amarillo
+2408,3925419,Ciudad,Mérida ,G01,Inconsistencia formal,Media,Amarillo
+2421,4668976,Ciudad,Leon Gto,G01,Inconsistencia formal,Media,Amarillo
+2423,7618879,Ciudad,San Luis Potosi,G01,Inconsistencia formal,Media,Amarillo
+2430,2342507,Ciudad,Gdl.,G01,Inconsistencia formal,Media,Amarillo
+2436,8045296,Ciudad,Trreón,G01,Inconsistencia formal,Media,Amarillo
+2439,2200383,Ciudad,Merida Yuc.,G01,Inconsistencia formal,Media,Amarillo
+2486,6626209,Ciudad,Pebla,G01,Inconsistencia formal,Media,Amarillo
+2526,4981257,Ciudad,puebla,G01,Inconsistencia formal,Media,Amarillo
+2567,3186438,Ciudad,GDL,G01,Inconsistencia formal,Media,Amarillo
+2610,3663543,Ciudad,Maztlán,G01,Inconsistencia formal,Media,Amarillo
+2631,9198570,Ciudad,Ciudad de Méxio,G01,Inconsistencia formal,Media,Amarillo
+2648,4627131,Ciudad,Touca,G01,Inconsistencia formal,Media,Amarillo
+2663,1434848,Ciudad,SAN LUIS POTOSÍ,G01,Inconsistencia formal,Media,Amarillo
+2665,5116154,Ciudad,Oax,G01,Inconsistencia formal,Media,Amarillo
+25,1552060,Precio (MXN),1631.38 MXN,M01,Inconsistencia formal,Media,Amarillo
+31,9321205,Precio (MXN),1001.69 MXN,M01,Inconsistencia formal,Media,Amarillo
+74,7524249,Precio (MXN),146.95 MXN,M01,Inconsistencia formal,Media,Amarillo
+86,4455697,Precio (MXN),$118.76,M01,Inconsistencia formal,Media,Amarillo
+196,6495675,Precio (MXN),$51.55,M01,Inconsistencia formal,Media,Amarillo
+235,9868153,Precio (MXN),$901.71,M01,Inconsistencia formal,Media,Amarillo
+312,2293280,Precio (MXN),$461.79,M01,Inconsistencia formal,Media,Amarillo
+559,5654484,Precio (MXN),"2084,82",M01,Inconsistencia formal,Media,Amarillo
+568,7800835,Precio (MXN),"390,82",M01,Inconsistencia formal,Media,Amarillo
+786,3499645,Precio (MXN),"2705,37",M01,Inconsistencia formal,Media,Amarillo
+996,1199322,Precio (MXN),"31,69",M01,Inconsistencia formal,Media,Amarillo
+1024,4176507,Precio (MXN),"356,31",M01,Inconsistencia formal,Media,Amarillo
+1289,1658637,Precio (MXN),$12.54,M01,Inconsistencia formal,Media,Amarillo
+1293,1144809,Precio (MXN),$234.98,M01,Inconsistencia formal,Media,Amarillo
+1345,6678712,Precio (MXN),90.11 MXN,M01,Inconsistencia formal,Media,Amarillo
+1447,7674516,Precio (MXN),$72.17,M01,Inconsistencia formal,Media,Amarillo
+1528,6451089,Precio (MXN),$62.07,M01,Inconsistencia formal,Media,Amarillo
+1531,1218837,Precio (MXN),"156,69",M01,Inconsistencia formal,Media,Amarillo
+1547,7110590,Precio (MXN),"2410,00",M01,Inconsistencia formal,Media,Amarillo
+1637,1855773,Precio (MXN),"90,34",M01,Inconsistencia formal,Media,Amarillo
+1662,1242816,Precio (MXN),$110.90,M01,Inconsistencia formal,Media,Amarillo
+1675,5593713,Precio (MXN),"1291,42",M01,Inconsistencia formal,Media,Amarillo
+1711,3444562,Precio (MXN),"$3,319.46",M01,Inconsistencia formal,Media,Amarillo
+1776,9629653,Precio (MXN),$53.54,M01,Inconsistencia formal,Media,Amarillo
+1802,5394666,Precio (MXN),$41.63,M01,Inconsistencia formal,Media,Amarillo
+1810,8463788,Precio (MXN),$72.18,M01,Inconsistencia formal,Media,Amarillo
+2004,1517816,Precio (MXN),"$2,375.18",M01,Inconsistencia formal,Media,Amarillo
+2013,6477389,Precio (MXN),311.03 MXN,M01,Inconsistencia formal,Media,Amarillo
+2044,4752292,Precio (MXN),"160,60",M01,Inconsistencia formal,Media,Amarillo
+2060,3947796,Precio (MXN),1171.74 MXN,M01,Inconsistencia formal,Media,Amarillo
+2088,6836123,Precio (MXN),"85,57",M01,Inconsistencia formal,Media,Amarillo
+2136,2055837,Precio (MXN),84.19 MXN,M01,Inconsistencia formal,Media,Amarillo
+2138,9493090,Precio (MXN),"158,24",M01,Inconsistencia formal,Media,Amarillo
+2263,5190852,Precio (MXN),253.62 MXN,M01,Inconsistencia formal,Media,Amarillo
+2320,1885784,Precio (MXN),"709,28",M01,Inconsistencia formal,Media,Amarillo
+2328,8005761,Precio (MXN),"137,46",M01,Inconsistencia formal,Media,Amarillo
+2357,4608101,Precio (MXN),"41,77",M01,Inconsistencia formal,Media,Amarillo
+2454,5213988,Precio (MXN),"206,03",M01,Inconsistencia formal,Media,Amarillo
+2487,2769606,Precio (MXN),"151,07",M01,Inconsistencia formal,Media,Amarillo
+2552,9456246,Precio (MXN),$201.71,M01,Inconsistencia formal,Media,Amarillo
+2638,6675963,Precio (MXN),"40,93",M01,Inconsistencia formal,Media,Amarillo
+14,5170549,Precio (MXN),-1965.15,M02,Error confirmado,Alta,Rojo
+297,4109826,Precio (MXN),-496,M02,Error confirmado,Alta,Rojo
+852,7241255,Precio (MXN),-253.32,M02,Error confirmado,Alta,Rojo
+1470,8054896,Precio (MXN),-2566.65,M02,Error confirmado,Alta,Rojo
+1738,5082579,Precio (MXN),-123.49,M02,Error confirmado,Alta,Rojo
+37,3288835,Fecha de alta,28/07/2023,F01,Inconsistencia formal,Media,Amarillo
+54,9274145,Fecha de alta,24/04/2024,F01,Inconsistencia formal,Media,Amarillo
+112,9187581,Fecha de alta,08/04/2026,F01,Inconsistencia formal,Media,Amarillo
+210,1827012,Fecha de alta,22/07/2026,F01,Inconsistencia formal,Media,Amarillo
+294,2687081,Fecha de alta,02/09/2024,F01,Inconsistencia formal,Media,Amarillo
+947,9832140,Fecha de alta,20/06/2023,F01,Inconsistencia formal,Media,Amarillo
+1173,3560505,Fecha de alta,03/07/2023,F01,Inconsistencia formal,Media,Amarillo
+1178,5539974,Fecha de alta,09/06/2025,F01,Inconsistencia formal,Media,Amarillo
+1195,3436181,Fecha de alta,01/09/2026,F01,Inconsistencia formal,Media,Amarillo
+1390,7690433,Fecha de alta,16/08/2024,F01,Inconsistencia formal,Media,Amarillo
+1520,8333274,Fecha de alta,05-27-2026,F01,Inconsistencia formal,Media,Amarillo
+1623,5820324,Fecha de alta,17/04/2024,F01,Inconsistencia formal,Media,Amarillo
+1876,9447710,Fecha de alta,01-19-2024,F01,Inconsistencia formal,Media,Amarillo
+2032,4867775,Fecha de alta,02-02-2026,F01,Inconsistencia formal,Media,Amarillo
+2052,7103968,Fecha de alta,06/03/2023,F01,Inconsistencia formal,Media,Amarillo
+2141,6839616,Fecha de alta,19/01/2023,F01,Inconsistencia formal,Media,Amarillo
+2419,5821476,Fecha de alta,14/07/2025,F01,Inconsistencia formal,Media,Amarillo
+2510,9377257,Fecha de alta,19/02/2024,F01,Inconsistencia formal,Media,Amarillo
+7,7589458,Fecha de alta,2025-10-32,F02,Error confirmado,Alta,Rojo
+65,1622813,Fecha de alta,2025-02-30,F02,Error confirmado,Alta,Rojo
+184,8732535,Fecha de alta,2047-01-26 00:00:00,F02,Error confirmado,Alta,Rojo
+208,6767681,Fecha de alta,2024-02-30,F02,Error confirmado,Alta,Rojo
+241,4036550,Fecha de alta,2035-07-12 00:00:00,F02,Error confirmado,Alta,Rojo
+267,3974213,Fecha de alta,2035-12-13 00:00:00,F02,Error confirmado,Alta,Rojo
+328,9943631,Fecha de alta,2038-12-17 00:00:00,F02,Error confirmado,Alta,Rojo
+377,7907294,Fecha de alta,2035-01-24 00:00:00,F02,Error confirmado,Alta,Rojo
+433,4828417,Fecha de alta,2026-13-07,F02,Error confirmado,Alta,Rojo
+444,9113140,Fecha de alta,2049-08-08 00:00:00,F02,Error confirmado,Alta,Rojo
+505,3763816,Fecha de alta,2032-06-07 00:00:00,F02,Error confirmado,Alta,Rojo
+568,7800835,Fecha de alta,2032-07-17 00:00:00,F02,Error confirmado,Alta,Rojo
+615,3021864,Fecha de alta,2032-07-03 00:00:00,F02,Error confirmado,Alta,Rojo
+752,9014382,Fecha de alta,2048-04-01 00:00:00,F02,Error confirmado,Alta,Rojo
+790,1589393,Fecha de alta,2032-03-24 00:00:00,F02,Error confirmado,Alta,Rojo
+837,9661827,Fecha de alta,2035-05-19 00:00:00,F02,Error confirmado,Alta,Rojo
+891,8228039,Fecha de alta,2040-11-01 00:00:00,F02,Error confirmado,Alta,Rojo
+911,2202328,Fecha de alta,2048-01-09 00:00:00,F02,Error confirmado,Alta,Rojo
+1108,4433288,Fecha de alta,2036-12-24 00:00:00,F02,Error confirmado,Alta,Rojo
+1119,7707311,Fecha de alta,2025-02-30,F02,Error confirmado,Alta,Rojo
+1312,3411669,Fecha de alta,2041-07-22 00:00:00,F02,Error confirmado,Alta,Rojo
+1328,2185848,Fecha de alta,2048-04-23 00:00:00,F02,Error confirmado,Alta,Rojo
+1400,3598337,Fecha de alta,2032-07-09 00:00:00,F02,Error confirmado,Alta,Rojo
+1465,3574198,Fecha de alta,2039-07-03 00:00:00,F02,Error confirmado,Alta,Rojo
+1488,9028347,Fecha de alta,2023-02-30,F02,Error confirmado,Alta,Rojo
+1539,1620236,Fecha de alta,2036-07-23 00:00:00,F02,Error confirmado,Alta,Rojo
+1555,6102347,Fecha de alta,2025-02-30,F02,Error confirmado,Alta,Rojo
+1696,8845157,Fecha de alta,2032-10-06 00:00:00,F02,Error confirmado,Alta,Rojo
+1820,8977223,Fecha de alta,2031-09-02 00:00:00,F02,Error confirmado,Alta,Rojo
+1831,1766227,Fecha de alta,2025-02-30,F02,Error confirmado,Alta,Rojo
+1845,5147019,Fecha de alta,2024-02-30,F02,Error confirmado,Alta,Rojo
+1854,3184331,Fecha de alta,2043-11-19 00:00:00,F02,Error confirmado,Alta,Rojo
+1893,6962844,Fecha de alta,2047-09-18 00:00:00,F02,Error confirmado,Alta,Rojo
+1944,4208801,Fecha de alta,2045-06-28 00:00:00,F02,Error confirmado,Alta,Rojo
+2106,7382529,Fecha de alta,2029-02-25 00:00:00,F02,Error confirmado,Alta,Rojo
+2119,3765618,Fecha de alta,2032-05-26 00:00:00,F02,Error confirmado,Alta,Rojo
+2140,5530704,Fecha de alta,2026-13-12,F02,Error confirmado,Alta,Rojo
+2216,2955420,Fecha de alta,2051-04-21 00:00:00,F02,Error confirmado,Alta,Rojo
+2241,2236811,Fecha de alta,2038-12-10 00:00:00,F02,Error confirmado,Alta,Rojo
+2267,6383179,Fecha de alta,2025-02-30,F02,Error confirmado,Alta,Rojo
+2421,4668976,Fecha de alta,2031-04-06 00:00:00,F02,Error confirmado,Alta,Rojo
+2476,1973968,Fecha de alta,2040-04-04 00:00:00,F02,Error confirmado,Alta,Rojo
+2478,8490969,Fecha de alta,2041-08-19 00:00:00,F02,Error confirmado,Alta,Rojo
+2515,1257676,Fecha de alta,2038-01-15 00:00:00,F02,Error confirmado,Alta,Rojo
+2524,8685108,Fecha de alta,2048-07-04 00:00:00,F02,Error confirmado,Alta,Rojo
+2602,5798037,Fecha de alta,2023-02-30,F02,Error confirmado,Alta,Rojo
+2618,7656553,Fecha de alta,07-04-2026,F02,Error confirmado,Alta,Rojo
+2650,5087267,Fecha de alta,2044-04-05 00:00:00,F02,Error confirmado,Alta,Rojo
+2,3060476,Contacto,ventas@grupo.com.mx,K02,Alerta,Media,Gris
+3,9408390,Contacto,ventas@aceros.com.mx,K02,Alerta,Media,Gris
+4,5838412,Contacto,ventas@aceros.com.mx,K02,Alerta,Media,Gris
+5,5537741,Contacto,ventas@materiales.com.mx,K02,Alerta,Media,Gris
+6,7534524,Contacto,ventas@materiales.com.mx,K02,Alerta,Media,Gris
+7,7589458,Contacto,ventas@electrica.com.mx,K02,Alerta,Media,Gris
+8,6842693,Contacto,ventas@materiales.com.mx,K02,Alerta,Media,Gris
+9,6284053,Contacto,ventas@distribuidora.com.mx,K02,Alerta,Media,Gris
+10,5567734,Contacto,ventas@suministros.com.mx,K02,Alerta,Media,Gris
+11,6265840,Contacto,ventas@aceros.com.mx,K02,Alerta,Media,Gris
+12,4513689,Contacto,ventas@aceros.com.mx,K02,Alerta,Media,Gris
+13,4302882,Contacto,ventas@suministros.com.mx,K02,Alerta,Media,Gris
+14,5170549,Contacto,ventas@grupo.com.mx,K02,Alerta,Media,Gris
+15,1961865,Contacto,ventas@distribuidora.com.mx,K02,Alerta,Media,Gris
+16,6010505,Contacto,ventas@suministros.com.mx,K02,Alerta,Media,Gris
+17,7652891,Contacto,ventas@materiales.com.mx,K02,Alerta,Media,Gris
+18,8450701,Contacto,ventas@materiales.com.mx,K02,Alerta,Media,Gris
+19,7832774,Contacto,ventas@materiales.com.mx,K02,Alerta,Media,Gris
+20,2672371,Contacto,ventas@suministros.com.mx,K02,Alerta,Media,Gris
+21,9828664,Contacto,ventas@electrica.com.mx,K02,Alerta,Media,Gris
+22,2639253,Contacto,ventas@materiales.com.mx,K02,Alerta,Media,Gris
+23,7157892,Contacto,ventas@electrica.com.mx,K02,Alerta,Media,Gris
+24,2513370,Contacto,ventas@grupo.com.mx,K02,Alerta,Media,Gris
+25,1552060,Contacto,ventas@electrica.com.mx,K02,Alerta,Media,Gris
+26,5303132,Contacto,ventas@materiales.com.mx,K02,Alerta,Media,Gris

@@ -1,0 +1,18 @@
+﻿kpi,valor,unidad,numerador,denominador,cobertura,limitacion
+SKU totales,2675.0,SKU,2675.0,,2675/2675,Corte disponible
+Unidades conocidas,1429603.0,unidades,1429603.0,,2675/2675,Suma de existencias válidas
+Valor inventario calculable,1614113846.33,MXN,1614113846.33,,2665/2675,"Precio registrado, no costo"
+Cobertura valoración,99.62616822429906,%,2665.0,2675.0,2665/2675,SKU con precio y stock válidos
+Unidades no valorizables,6285.0,unidades,6285.0,1429603.0,2675/2675,Precio faltante o inválido
+IC original,87.77570093457943,%,2348.0,2675.0,2675/2675,"Reglas incluidas, alertas aparte"
+IC final,97.45794392523365,%,2607.0,2675.0,2675/2675,No implica exactitud comercial
+Agotados,160.0,SKU,160.0,2675.0,2675/2675,Stock 0 actual
+Tasa agotamiento,5.981308411214954,%,160.0,2675.0,2675/2675,No duración
+CR3 proveedores,42.350208770233436,%,683580583.71,1614113846.3300002,2665/2675,Proveedores identificados
+HHI proveedores,947.4298496361641,índice,947.4298496361641,,2665/2675,No umbral regulatorio
+SKU precio atípico,85.0,SKU,85.0,2665.0,2665/2675,Artículo prioritario; categoría alternativa
+Valor asociado a atípicos,762360182.75,MXN,762360182.75,1614113846.33,2665/2675,Exposición no error
+Fechas válidas,2617.0,SKU,2617.0,2675.0,2617/2675,No altas netas
+SKU para 80% valor,287.0,SKU,287.0,2675.0,2665/2675,ABC de corte
+Antiguos alto valor,78.0,SKU,78.0,2607.0,2607/2675,P75 antigüedad y P90 valor
+Artículos proveedor único,0.0,artículos,0.0,96.0,2661/2675 SKU,Equivalencia textual

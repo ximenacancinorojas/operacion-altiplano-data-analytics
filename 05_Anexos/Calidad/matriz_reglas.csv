@@ -1,0 +1,36 @@
+﻿id,columna,dimension,condicion,metodo,severidad,justificacion,semaforo,incluye_IC,tipo
+A01,SKU,Completitud,Ausencia/marcador,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+T01,SKU,Consistencia,Espacios/Unicode no normalizados,Máscara booleana vectorizada,Baja,Normalización sin cambio semántico,Verde,True,Inconsistencia formal
+A02,Producto,Completitud,Ausencia/marcador,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+T02,Producto,Consistencia,Espacios/Unicode no normalizados,Máscara booleana vectorizada,Baja,Normalización sin cambio semántico,Verde,True,Inconsistencia formal
+A03,Categoría,Completitud,Ausencia/marcador,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+T03,Categoría,Consistencia,Espacios/Unicode no normalizados,Máscara booleana vectorizada,Baja,Normalización sin cambio semántico,Verde,True,Inconsistencia formal
+A04,Precio (MXN),Completitud,Ausencia/marcador,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+A05,Existencias,Completitud,Ausencia/marcador,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+A06,Proveedor,Completitud,Ausencia/marcador,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+T06,Proveedor,Consistencia,Espacios/Unicode no normalizados,Máscara booleana vectorizada,Baja,Normalización sin cambio semántico,Verde,True,Inconsistencia formal
+A07,Ciudad,Completitud,Ausencia/marcador,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+T07,Ciudad,Consistencia,Espacios/Unicode no normalizados,Máscara booleana vectorizada,Baja,Normalización sin cambio semántico,Verde,True,Inconsistencia formal
+A08,Fecha de alta,Completitud,Ausencia/marcador,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+A09,Contacto,Completitud,Ausencia/marcador,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+T09,Contacto,Consistencia,Espacios/Unicode no normalizados,Máscara booleana vectorizada,Baja,Normalización sin cambio semántico,Verde,True,Inconsistencia formal
+S01,SKU,Unicidad,SKU repetido,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+S02,SKU,Validez,Identificador no compuesto por dígitos (patrón observado),Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+D01,SKU,Unicidad,Fila exacta repetida,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+P01,Producto,Consistencia,Nombre raro similar a otro,Máscara booleana vectorizada,Media,Puede ser una presentación legítima,Gris,False,Alerta
+P02,Producto,Validez,Caracteres de control,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+C01,Categoría,Consistencia,Etiqueta homologable distinta,Máscara booleana vectorizada,Media,Diccionario explícito,Amarillo,True,Inconsistencia formal
+C01X,Categoría,Validez,Etiqueta sin equivalencia,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+G01,Ciudad,Consistencia,Etiqueta homologable distinta,Máscara booleana vectorizada,Media,Diccionario explícito,Amarillo,True,Inconsistencia formal
+G01X,Ciudad,Validez,Etiqueta sin equivalencia,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+G02,Ciudad,Consistencia,Difiere de ciudad modal del proveedor,Máscara booleana vectorizada,Media,Proveedor puede operar en varias ciudades,Gris,False,Alerta
+M01,Precio (MXN),Consistencia,Tipo convertible,Máscara booleana vectorizada,Media,Conversión documentada,Amarillo,True,Inconsistencia formal
+M02,Precio (MXN),Validez,Valor no recuperable,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+E01,Existencias,Consistencia,Tipo convertible,Máscara booleana vectorizada,Media,Conversión documentada,Amarillo,True,Inconsistencia formal
+E02,Existencias,Validez,Valor no recuperable,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+F01,Fecha de alta,Consistencia,Tipo convertible,Máscara booleana vectorizada,Media,Conversión documentada,Amarillo,True,Inconsistencia formal
+F02,Fecha de alta,Validez,Valor no recuperable,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+F03,Fecha de alta,Actualidad,Alta anterior a 2009 (año del Portal),Máscara booleana vectorizada,Media,Fecha antigua puede ser legítima,Gris,False,Alerta
+K01,Contacto,Validez,Sintaxis de correo inválida,Máscara booleana vectorizada,Alta,Control de campo obligatorio,Rojo,True,Error confirmado
+K02,Contacto,Consistencia,Dominio distinto de moda del proveedor,Máscara booleana vectorizada,Media,Dominio alternativo no prueba error,Gris,False,Alerta
+K03,Contacto,Consistencia,Correo compartido entre proveedores,Máscara booleana vectorizada,Media,Confirmar titularidad,Gris,False,Alerta

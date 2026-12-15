@@ -1,0 +1,97 @@
+﻿articulo_comparable,producto,categoria,proveedores,ciudades,ofertas,stock_conocido,proveedores_disponibles,ciudades_disponibles,ofertas_disponibles,todas_agotadas
+ART-00ddfec35bf8,Flexómetro 5 m,Herramienta,12,12,32,32,12,12,30,False
+ART-019f2ba50479,"Llave de paso 3/4""",Plomería,14,14,27,27,14,14,26,False
+ART-0332ce935ce4,Chaleco reflejante naranja,Seguridad,13,13,29,29,13,13,29,False
+ART-058b40cb2ca8,Candado de latón 50 mm,Ferretería,10,10,24,24,10,10,24,False
+ART-05e1243642e5,Sellador 5x1 19 L,Acabados,15,15,36,36,15,15,35,False
+ART-0e989c9a6de2,Botas dieléctricas talla 27,Seguridad,13,13,20,20,13,13,20,False
+ART-0fd2249b4771,Cable THW cal. 14,Eléctrico,11,11,21,21,11,11,19,False
+ART-106fb3e945ba,Rotomartillo SDS 800 W,Herramienta,15,15,30,30,15,15,27,False
+ART-11c9cbb73b21,Casco de seguridad clase G,Seguridad,12,12,31,31,12,12,29,False
+ART-146690f29435,Lámpara LED 18 W,Eléctrico,13,13,26,26,12,12,25,False
+ART-1c8e0efcaef7,Casco de seguridad clase E,Seguridad,13,13,38,38,13,13,37,False
+ART-1f5de5939a98,"Tornillo hexagonal 5/8""",Ferretería,10,10,14,14,9,9,12,False
+ART-22fa9829317f,"Tinaco 1,100 L",Plomería,12,12,23,23,12,12,23,False
+ART-2f4406baa8cb,"Varilla corrugada 3/8""",Construcción,12,12,24,24,12,12,24,False
+ART-31c7ccc63e21,Block hueco 12x20x40,Construcción,13,13,28,28,13,13,28,False
+ART-3260d6927488,"Esmeriladora angular 7""",Herramienta,12,12,34,34,12,12,33,False
+ART-35124c080ece,"Codo PVC 90° 4""",Plomería,10,10,21,21,10,10,21,False
+ART-393a692a41ed,Tinaco 750 L,Plomería,11,11,19,19,11,11,18,False
+ART-3aa9dd3719ba,Contacto dúplex polarizado,Eléctrico,13,13,35,35,13,13,33,False
+ART-3b01387355b2,"Pinza de electricista 9""",Herramienta,14,14,34,34,14,14,32,False
+ART-3bf6911e9eab,"Pinza de electricista 8""",Herramienta,13,13,28,28,13,13,27,False
+ART-3c16bfe56827,Mortero 50 kg,Construcción,12,12,26,26,11,11,25,False
+ART-3eec8761de4b,"Bisagra de acero 3""",Ferretería,9,9,18,18,9,9,18,False
+ART-4125a8197c39,Esmalte alquidálico blanco 1 L,Acabados,13,13,33,33,13,13,31,False
+ART-41f71c3528fe,Guante de nitrilo caja 100,Seguridad,13,13,37,37,13,13,36,False
+ART-43810951f31a,"Tornillo hexagonal 1/2""",Ferretería,11,11,18,18,10,10,17,False
+ART-456a693bf68c,Thinner estándar 4 L,Acabados,11,11,23,23,11,11,21,False
+ART-4760a8a74491,Taladro percutor 500 W,Herramienta,11,11,23,23,10,10,22,False
+ART-4acd7ad0bf9e,Juego de desarmadores 6 pzs,Herramienta,13,13,33,33,13,13,32,False
+ART-4eb1028b949c,Candado de latón 30 mm,Ferretería,9,9,19,19,9,9,16,False
+ART-51d1d8d24d11,Cable THW cal. 10,Eléctrico,13,13,19,19,13,13,17,False
+ART-525f540accf5,Chaleco reflejante verde,Seguridad,12,12,27,27,12,12,26,False
+ART-5469ca6d8b00,"Codo PVC 90° 1/2""",Plomería,13,13,24,24,13,13,23,False
+ART-5738b195bed2,Lámpara LED 9 W,Eléctrico,10,10,11,11,10,10,11,False
+ART-59ecff2c661b,"Cadena galvanizada 3/16"" m",Ferretería,15,15,42,42,15,15,37,False
+ART-5fa6437f8814,Flexómetro 8 m,Herramienta,15,15,36,36,15,15,35,False
+ART-6080bfe051a6,"Tubo PVC 4"" 6 m",Plomería,14,14,40,40,13,13,35,False
+ART-6a422bc1f12c,"Varilla corrugada 1/2""",Construcción,10,10,23,23,10,10,23,False
+ART-6b0ad912b10b,Silicón blanco 280 ml,Acabados,14,14,29,29,14,14,27,False
+ART-7339e6dc50d6,Centro de carga 4 polos,Eléctrico,10,10,16,16,9,9,14,False
+ART-74515527604e,"Tubo de cobre 3/4"" 6 m",Plomería,13,13,25,25,13,13,25,False
+ART-78bd6d4355f4,Cemento gris 50 kg,Construcción,12,12,31,31,12,12,29,False
+ART-7b7023682dc5,"Bisagra de acero 3 1/2""",Ferretería,11,11,20,20,11,11,19,False
+ART-7bf72965d714,Contacto dúplex con tierra,Eléctrico,12,12,35,35,12,12,34,False
+ART-81e02d65f2dc,Interruptor termomagnético 30 A,Eléctrico,10,10,13,13,10,10,12,False
+ART-848233da10e5,"Tubo de cobre 1/2"" 6 m",Plomería,12,12,24,24,12,12,19,False
+ART-852b0722684c,"Llave de paso 1/2""",Plomería,15,15,32,32,15,15,32,False
+ART-85d174c365ac,"Varilla corrugada 5/8""",Construcción,10,10,26,26,10,10,24,False
+ART-875095e073bf,Sellador 5x1 4 L,Acabados,13,13,30,30,12,12,28,False
+ART-88d013933215,Lentes de seguridad oscuros,Seguridad,11,11,31,31,11,11,31,False
+ART-8a8bd2a82105,Extensión uso rudo 10 m,Eléctrico,12,12,34,34,11,11,30,False
+ART-999d3738d4d6,"Clavo estándar 3"" kg",Ferretería,10,10,16,16,9,9,14,False
+ART-9ac7cabd2f2f,Pintura vinílica color 19 L,Acabados,13,13,25,25,11,11,22,False
+ART-9ce76211c307,"Rotomartillo SDS 1,050 W",Herramienta,13,13,34,34,12,12,31,False
+ART-a09ea61d50bd,Interruptor termomagnético 20 A,Eléctrico,8,8,20,20,7,7,18,False
+ART-a725219d667a,Block hueco 15x20x40,Construcción,15,15,37,37,15,15,37,False
+ART-aed6c16d06fa,"Taquete plástico 5/16"" bolsa 100",Ferretería,14,14,32,32,13,13,31,False
+ART-b228622e59e2,"clavo estándar 2"" kg",Ferretería,7,7,11,11,7,7,11,False
+ART-b4c982883c1a,"Tornillo hexagonal 3/8""",Ferretería,11,11,19,19,10,10,16,False
+ART-b5100a1de189,"Cadena galvanizada 1/4"" m",Ferretería,14,14,34,34,14,14,33,False
+ART-b562a813f307,"Codo PVC 90° 2""",Plomería,11,11,21,21,11,11,20,False
+ART-b58bb5d7789c,Juego de desarmadores 12 pzs,Herramienta,13,13,35,35,13,13,33,False
+ART-b66789666e2e,Lentes de seguridad claros,Seguridad,15,15,37,37,14,14,33,False
+ART-b897bd5e96f5,"Esmeriladora angular 4 1/2""",Herramienta,11,11,23,23,11,11,20,False
+ART-bc181493430e,Extensión uso rudo 5 m,Eléctrico,15,15,38,38,15,15,38,False
+ART-bf6ae21dbcca,Botas dieléctricas talla 26,Seguridad,12,12,25,25,12,12,25,False
+ART-bfa14d7d689f,"Clavo estándar 2 1/2"" kg",Ferretería,13,13,26,26,10,10,22,False
+ART-c070eff7680d,Centro de carga 8 polos,Eléctrico,13,13,20,20,13,13,19,False
+ART-c14cdc6c5468,Pintura vinílica blanca 4 L,Acabados,10,10,25,25,10,10,21,False
+ART-c1cea9e265b5,Centro de carga 2 polos,Eléctrico,10,10,20,20,10,10,20,False
+ART-ce940154be98,Interruptor termomagnético 15 A,Eléctrico,13,13,28,28,13,13,27,False
+ART-d21256ab41a5,Taladro percutor 800 W,Herramienta,9,9,15,15,9,9,15,False
+ART-d29636493633,Impermeabilizante acrílico 10 años 19 L,Acabados,14,14,37,37,14,14,35,False
+ART-d333c52c6f4f,Thinner estándar 1 L,Acabados,14,14,36,36,13,13,30,False
+ART-d5883dcffe96,Silicón transparente 280 ml,Acabados,14,14,24,24,13,13,22,False
+ART-d8519a8181e9,Pintura vinílica blanca 19 L,Acabados,7,7,11,11,7,7,11,False
+ART-d9694196f66f,Taladro percutor 650 W,Herramienta,12,12,23,23,12,12,22,False
+ART-d9c6311b2dde,"Bisagra de acero 4""",Ferretería,14,14,26,26,14,14,24,False
+ART-df5bce8e2366,"Taquete plástico 1/4"" bolsa 100",Ferretería,13,13,32,32,13,13,30,False
+ART-df5cbd7d64e2,Cable THW cal. 12,Eléctrico,13,13,19,19,11,11,16,False
+ART-e1024474760d,Arnés de cuerpo completo 1 anillo,Seguridad,13,13,30,30,13,13,29,False
+ART-e3e1c62c5841,Tinaco 450 L,Plomería,11,11,18,18,11,11,16,False
+ART-e45ec938a6a4,Mortero 25 kg,Construcción,13,13,32,32,12,12,28,False
+ART-e47aa49d91c6,"Tornillo hexagonal 1/4""",Ferretería,9,9,14,14,9,9,14,False
+ART-e596fa2653f6,"Grava 3/4"" m³",Construcción,15,15,58,58,15,15,55,False
+ART-e9ea18cc593b,Esmalte alquidálico negro 1 L,Acabados,11,11,24,24,11,11,22,False
+ART-ea2299c9bd7d,"Cespol flexible 1 1/2""",Plomería,15,15,74,74,15,15,71,False
+ART-ea2dce7ebf92,Impermeabilizante acrílico 5 años 19 L,Acabados,12,12,27,27,12,12,26,False
+ART-eca3799e7724,Cemento gris 25 kg,Construcción,14,14,42,42,14,14,40,False
+ART-ed1cdf358009,Guante de nitrilo caja 50,Seguridad,14,14,36,36,14,14,32,False
+ART-f5a9352c4268,Candado de latón 40 mm,Ferretería,12,12,26,26,12,12,24,False
+ART-f5e0ffe83699,Arena cernida m³,Construcción,15,15,56,56,15,15,52,False
+ART-f6f102142b4a,Botas dieléctricas talla 28,Seguridad,13,13,21,21,12,12,17,False
+ART-f92cb02f5feb,"Tubo PVC 2"" 6 m",Plomería,12,12,28,28,11,11,24,False
+ART-fccbf0762970,Lámpara LED 12 W,Eléctrico,13,13,26,26,13,13,26,False
+ART-ff7449e49f52,Arnes de cuerpo completo 3 anillos,Seguridad,15,15,28,28,15,15,28,False

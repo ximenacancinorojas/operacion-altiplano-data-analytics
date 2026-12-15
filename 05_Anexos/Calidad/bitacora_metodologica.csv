@@ -1,0 +1,14 @@
+﻿capitulo,objetivo,metodo,variables,cobertura,parametros,resultado,limitaciones
+11,Exposición económica,Agregación,"precio, existencias, categoría, proveedor, ciudad",2665/2675,"Precio >0, stock entero >=0","$1,614,113,846.33 MXN",No costo contable; valor faltante desconocido
+12,Priorizar valor,Pareto/ABC,valor,2505/2675,"80%, 95%, 100%; empate SKU","[43, 287, 846]",No rotación ni rentabilidad
+13,Asociación con antigüedad,Pearson/Spearman y cuadrantes,"edad, precio, stock, valor, agotado",2607/2675 edad-valor,Mediana; P75/P90,78 candidatos antiguos de alto valor,Sin duración de almacenamiento
+14,Concentración,CR y HHI,"proveedor, valor",2665/2675,HHI 10000×sum(s²),CR3=42.35%,"Ciudad del proveedor, no almacén"
+15,Comparabilidad,Clave exacta normalizada + similitud solo revisión,"producto, categoría",2661/2675,Sin fusionar candidatos; similitud ≥0.82,96 grupos,"Equivalencia textual, no certificada"
+16,Precios relativos,Mediana leave-one-out,"precio, artículo, proveedor, ciudad",2651/2675,n>=3 referencia; no se mezclan presentaciones,96 grupos con ≥2 precios,Comparación provisional de precios registrados
+17,Alternativas,"Cobertura, Jaccard, voraz","artículo, proveedor, ciudad, stock",2661/2675,Cesta ilustrativa: 2 nombres frecuentes por categoría,0 grupos proveedor único,No demanda ni cobertura física
+18,Agotamiento,"Tasas, V de Cramér, U de Mann-Whitney","stock, precio, antigüedad, categoría, proveedor, ciudad",2675/2675,Esperados ≥5; Holm dentro de familia,5.98%,Corte único; asociaciones no causales
+19,Anomalías,IQR/MAD log; Isolation Forest,"precio, artículo, categoría, stock, edad",2665/2675; ISO 2607/2675,n>=8/20; IQR 1.5; MAD 3.5; seed 42; ISO 3%,85 precios señalados,Sin etiquetas de error; contaminación elegida para revisión
+20,Sensibilidad,Exclusión descriptiva,"valor, precio_atipico",2665/2675,Sin imputación,47.23% del valor asociado,No estimación contable
+21,Altas,Serie por fecha válida,fecha alta,2617/2675,Meses sin altas incluidos,74 altas máximo mensual,No reconstruye bajas ni histórico neto
+22,Segmentar acciones,Reglas + diagnóstico K-means,"ABC, disponibilidad, edad, precio relativo, alternativas, calidad; K-means precio/stock/edad",2607/2675 exploratorio,k=2–5; escalado robusto; dos semillas,Mejor silueta=0.341; no publicar clusters,Utilidad comercial no validada
+23,Priorizar,Reglas independientes,"valor, ABC, calidad, alternativas, edad, precio relativo",2675/2675,Prioridad alta/media; no score,207 SKU señalados,"Acciones propuestas, no errores confirmados"

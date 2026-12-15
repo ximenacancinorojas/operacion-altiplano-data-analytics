@@ -1,0 +1,11 @@
+﻿kpi,valor,unidad,numerador,denominador,cobertura,limitacion
+Valor inventario calculable,1614113846.33,MXN,1614113846.33,,2665/2675,"Precio registrado, no costo"
+Cobertura valoración,99.62616822429906,%,2665.0,2675.0,2665/2675,SKU con precio y stock válidos
+IC original,87.77570093457943,%,2348.0,2675.0,2675/2675,"Reglas incluidas, alertas aparte"
+IC final,97.45794392523365,%,2607.0,2675.0,2675/2675,No implica exactitud comercial
+Tasa agotamiento,5.981308411214954,%,160.0,2675.0,2675/2675,No duración
+CR3 proveedores,42.350208770233436,%,683580583.71,1614113846.3300002,2665/2675,Proveedores identificados
+SKU precio atípico,85.0,SKU,85.0,2665.0,2665/2675,Artículo prioritario; categoría alternativa
+Valor asociado a atípicos,762360182.75,MXN,762360182.75,1614113846.33,2665/2675,Exposición no error
+SKU para 80% valor,287.0,SKU,287.0,2675.0,2665/2675,ABC de corte
+Antiguos alto valor,78.0,SKU,78.0,2607.0,2607/2675,P75 antigüedad y P90 valor

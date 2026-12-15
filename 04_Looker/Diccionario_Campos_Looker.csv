@@ -1,0 +1,44 @@
+﻿campo,nombre_ejecutivo,descripcion,tipo,unidad,agregacion,denominador,limitacion
+SKU,Sku,Identificador único,Texto,identificador,COUNT_DISTINCT,Catálogo,Importar como texto
+Producto,Producto,Producto,object,dimensión,Dimensión / sin suma,Según campo válido,Ver metodología del capítulo correspondiente
+Categoría,Categoría,Categoría,object,dimensión,Dimensión / sin suma,Según campo válido,Ver metodología del capítulo correspondiente
+Precio (MXN),Precio (mxn),Precio unitario registrado,float64,MXN,AVG/MIN/MAX,Precios válidos,No costo de compra
+Existencias,Existencias,Existencias registradas,Int64,unidades,SUM,Stock válido,No volumen físico
+Proveedor,Proveedor,Proveedor,object,dimensión,Dimensión / sin suma,Según campo válido,Ver metodología del capítulo correspondiente
+Ciudad,Ciudad,Ciudad,object,dimensión,Dimensión / sin suma,Según campo válido,Corte transversal; ciudad del proveedor; artículo por nombre
+Fecha de alta,Fecha de alta,Fecha de alta,Fecha ISO,fecha,Dimensión / sin suma,Según campo válido,Ver metodología del capítulo correspondiente
+valor_inventario,Valor inventario,Valor calculable de precio por existencias,float64,MXN,SUM,SKU con precio y stock válidos,No costo; nulo si no calculable
+antiguedad_dias,Antiguedad dias,Días desde fecha de alta,float64,días,MEDIAN/AVG,Fechas válidas,No tiempo de almacenamiento
+anio_alta,Anio alta,Anio alta,Int64,dimensión,Dimensión / sin suma,Según campo válido,Ver metodología del capítulo correspondiente
+mes_alta,Mes alta,Mes alta,object,dimensión,Dimensión / sin suma,Según campo válido,Ver metodología del capítulo correspondiente
+disponibilidad,Disponibilidad,Disponibilidad,object,dimensión,Dimensión / sin suma,Según campo válido,Ver metodología del capítulo correspondiente
+agotado,Agotado,Stock igual a cero,boolean,booleano,SUM / COUNT válido,Existencias válidas,No duración
+clase_abc,Clase abc,Clase abc,object,dimensión,Dimensión / sin suma,Según campo válido,Ver metodología del capítulo correspondiente
+participacion_economica,Participacion economica,Fracción del total fijo del corte,float64,fracción,SUM,Valor calculable total del corte,No recalcula denominador con filtro
+articulo_comparable,Articulo comparable,Articulo comparable,object,dimensión,Dimensión / sin suma,Según campo válido,Corte transversal; ciudad del proveedor; artículo por nombre
+confianza_equivalencia,Confianza equivalencia,Confianza equivalencia,object,dimensión,Dimensión / sin suma,Según campo válido,Ver metodología del capítulo correspondiente
+comparable_confirmado_texto,Comparable confirmado texto,Comparable confirmado texto,bool,booleano,COUNTIF / AVG sobre elegibles,SKU evaluables,No interpretar falso como evaluado si nivel de anomalía no evaluable
+alternativas_proveedor,Alternativas proveedor,Otros proveedores registrados para artículo,float64,proveedores,NO SUM,Grupos textualmente comparables,Atributo repetido de grupo; no aditivo
+alternativas_disponibles,Alternativas disponibles,Otros proveedores con oferta positiva,float64,proveedores,NO SUM,Grupos textualmente comparables,Atributo no aditivo
+proveedores_articulo,Proveedores articulo,proveedores articulo,float64,conteo,NO SUM,Artículo comparable,Atributo de grupo repetido
+ciudades_articulo,Ciudades articulo,ciudades articulo,float64,conteo,NO SUM,Artículo comparable,Atributo de grupo repetido
+precio_referencia,Precio referencia,Mediana de los otros SKU del mismo nombre,float64,MXN,NO SUM,Grupos con ≥3 precios,Comparabilidad textual
+desviacion_precio_relativa,Desviacion precio relativa,Precio / referencia - 1,float64,fracción,MEDIAN,SKU con referencia,No ahorro confirmado
+outlier_articulo,Outlier articulo,Outlier articulo,bool,booleano,COUNTIF / AVG sobre elegibles,SKU evaluables,No interpretar falso como evaluado si nivel de anomalía no evaluable
+outlier_categoria,Outlier categoria,Outlier categoria,bool,booleano,COUNTIF / AVG sobre elegibles,SKU evaluables,No interpretar falso como evaluado si nivel de anomalía no evaluable
+precio_atipico,Precio atipico,Precio atipico,bool,booleano,COUNTIF / AVG sobre elegibles,SKU evaluables,No interpretar falso como evaluado si nivel de anomalía no evaluable
+nivel_anomalia,Nivel anomalia,Nivel anomalia,object,dimensión,Dimensión / sin suma,Según campo válido,Ver metodología del capítulo correspondiente
+iso_alerta,Iso alerta,Iso alerta,boolean,booleano,COUNTIF / AVG sobre elegibles,SKU evaluables,No interpretar falso como evaluado si nivel de anomalía no evaluable
+confiable_original,Confiable original,Confiable original,bool,booleano,COUNTIF / AVG sobre elegibles,SKU evaluables,No interpretar falso como evaluado si nivel de anomalía no evaluable
+confiable_final,Confiable final,Confiable final,boolean,booleano,COUNTIF / AVG sobre elegibles,SKU evaluables,No interpretar falso como evaluado si nivel de anomalía no evaluable
+requiere_revision,Requiere revision,Requiere revision,boolean,booleano,COUNTIF / AVG sobre elegibles,SKU evaluables,No interpretar falso como evaluado si nivel de anomalía no evaluable
+numero_incidencias_originales,Numero incidencias originales,Número de reglas señaladas por SKU,int64,incidencias,SUM,SKU,No equivale a SKU afectados
+precio_valido,Precio valido,Precio valido,bool,booleano,COUNTIF / AVG sobre elegibles,SKU evaluables,No interpretar falso como evaluado si nivel de anomalía no evaluable
+fecha_valida,Fecha valida,Fecha valida,bool,booleano,COUNTIF / AVG sobre elegibles,SKU evaluables,No interpretar falso como evaluado si nivel de anomalía no evaluable
+existencias_valido,Existencias valido,Existencias valido,bool,booleano,COUNTIF / AVG sobre elegibles,SKU evaluables,No interpretar falso como evaluado si nivel de anomalía no evaluable
+valorable,Valorable,Valorable,bool,booleano,COUNTIF / AVG sobre elegibles,SKU evaluables,No interpretar falso como evaluado si nivel de anomalía no evaluable
+prioridad_revision,Prioridad revision,Prioridad revision,object,dimensión,Dimensión / sin suma,Según campo válido,Ver metodología del capítulo correspondiente
+segmento_reglas,Segmento reglas,Segmento reglas,object,dimensión,Dimensión / sin suma,Según campo válido,Ver metodología del capítulo correspondiente
+cuadrante_edad_valor,Cuadrante edad valor,Cuadrante edad valor,object,dimensión,Dimensión / sin suma,Según campo válido,Ver metodología del capítulo correspondiente
+antiguo_alto_valor,Antiguo alto valor,Antiguo alto valor,bool,booleano,COUNTIF / AVG sobre elegibles,SKU evaluables,No interpretar falso como evaluado si nivel de anomalía no evaluable
+antiguo_alto_stock,Antiguo alto stock,Antiguo alto stock,boolean,booleano,COUNTIF / AVG sobre elegibles,SKU evaluables,No interpretar falso como evaluado si nivel de anomalía no evaluable

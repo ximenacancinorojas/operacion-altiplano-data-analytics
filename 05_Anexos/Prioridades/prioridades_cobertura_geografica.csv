@@ -1,0 +1,16 @@
+﻿tipo,entidad,articulos,registrados,disponibles,cobertura,faltantes,accion
+Ciudad,Hermosillo,4,4,4,1.0,,Explorar combinación de fuentes; ciudad no es ubicación de almacén
+Ciudad,Guadalajara,4,4,4,1.0,,Explorar combinación de fuentes; ciudad no es ubicación de almacén
+Ciudad,Veracruz,4,4,4,1.0,,Explorar combinación de fuentes; ciudad no es ubicación de almacén
+Ciudad,Querétaro,4,4,4,1.0,,Explorar combinación de fuentes; ciudad no es ubicación de almacén
+Ciudad,San Luis Potosí,4,4,4,1.0,,Explorar combinación de fuentes; ciudad no es ubicación de almacén
+Ciudad,León,4,4,4,1.0,,Explorar combinación de fuentes; ciudad no es ubicación de almacén
+Ciudad,Monterrey,4,4,4,1.0,,Explorar combinación de fuentes; ciudad no es ubicación de almacén
+Ciudad,Mazatlán,4,4,4,1.0,,Explorar combinación de fuentes; ciudad no es ubicación de almacén
+Ciudad,Mérida,4,4,4,1.0,,Explorar combinación de fuentes; ciudad no es ubicación de almacén
+Ciudad,Oaxaca,4,4,4,1.0,,Explorar combinación de fuentes; ciudad no es ubicación de almacén
+Ciudad,Torreón,4,4,4,1.0,,Explorar combinación de fuentes; ciudad no es ubicación de almacén
+Ciudad,Tijuana,4,4,4,1.0,,Explorar combinación de fuentes; ciudad no es ubicación de almacén
+Ciudad,Ciudad de México,4,3,3,0.75,ART-b58bb5d7789c,Explorar combinación de fuentes; ciudad no es ubicación de almacén
+Ciudad,Puebla,4,3,3,0.75,ART-d29636493633,Explorar combinación de fuentes; ciudad no es ubicación de almacén
+Ciudad,Toluca,4,3,3,0.75,ART-b58bb5d7789c,Explorar combinación de fuentes; ciudad no es ubicación de almacén

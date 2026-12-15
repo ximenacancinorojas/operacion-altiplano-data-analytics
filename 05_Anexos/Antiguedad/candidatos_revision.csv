@@ -1,0 +1,118 @@
+﻿SKU,Producto,Proveedor,Ciudad,Categoría,Fecha de alta,antiguedad_dias,Precio (MXN),Existencias,valor_inventario,cuadrante_edad_valor,antiguo_alto_valor,antiguo_alto_stock
+5393200,Arena cernida m³,Herrajes y Tornillería Pacífico,Mazatlán,Construcción,2023-09-10,1188.0,44889.0,1057,47447673.0,Antiguo / Alto valor,True,False
+8846362,Guante de nitrilo caja 50,Grupo Ferretero Occidente,Guadalajara,Seguridad,2023-09-27,1171.0,19910.0,646,12861860.0,Antiguo / Alto valor,True,False
+1225935,Thinner estándar 1 L,Materiales Huasteca,San Luis Potosí,Acabados,2023-12-20,1087.0,12223.0,1028,12565244.0,Antiguo / Alto valor,True,False
+2779193,"Clavo estándar 2 1/2"" kg",Abastecedora Oaxaqueña,Oaxaca,Ferretería,2023-01-25,1416.0,4628.0,1379,6382012.0,Antiguo / Alto valor,True,True
+3202199,"Rotomartillo SDS 1,050 W",Herrajes y Tornillería Pacífico,Mazatlán,Herramienta,2024-01-10,1066.0,4914.87,1246,6123928.02,Antiguo / Alto valor,True,False
+6701943,Rotomartillo SDS 800 W,Grupo Constructor Lagunero,Torreón,Herramienta,2023-09-03,1195.0,5179.89,1122,5811836.58,Antiguo / Alto valor,True,False
+1947155,Rotomartillo SDS 800 W,Eléctrica Central,Ciudad de México,Herramienta,2023-12-06,1101.0,4272.03,1320,5639079.6,Antiguo / Alto valor,True,True
+7375489,"Rotomartillo SDS 1,050 W",Grupo Ferretero Occidente,Guadalajara,Herramienta,2023-01-05,1436.0,4284.65,1306,5595752.899999999,Antiguo / Alto valor,True,True
+6933015,Contacto dúplex con tierra,Abastecedora Oaxaqueña,Oaxaca,Eléctrico,2023-09-10,1188.0,2992.0,1451,4341392.0,Antiguo / Alto valor,True,True
+9137522,Rotomartillo SDS 800 W,Grupo Constructor Lagunero,Torreón,Herramienta,2023-03-09,1373.0,4807.0,839,4033073.0,Antiguo / Alto valor,True,False
+2787021,"Tinaco 1,100 L",Herrajes y Tornillería Pacífico,Mazatlán,Plomería,2023-04-28,1323.0,2941.39,1300,3823807.0,Antiguo / Alto valor,True,True
+8441492,Rotomartillo SDS 800 W,Distribuidora Norteña,Monterrey,Herramienta,2024-01-08,1068.0,5059.94,663,3354740.2199999997,Antiguo / Alto valor,True,False
+6296303,Rotomartillo SDS 800 W,Ferremayoreo del Centro,Toluca,Herramienta,2023-05-27,1294.0,2994.59,1119,3350946.21,Antiguo / Alto valor,True,False
+2204060,Pintura vinílica blanca 4 L,Herrajes y Tornillería Pacífico,Mazatlán,Acabados,2023-12-13,1094.0,2349.24,1422,3340619.28,Antiguo / Alto valor,True,True
+4797954,Pintura vinílica blanca 4 L,Eléctrica Central,Ciudad de México,Acabados,2023-01-07,1434.0,2804.76,1188,3332054.8800000004,Antiguo / Alto valor,True,False
+1909925,Tinaco 450 L,Comercializadora del Golfo,Veracruz,Plomería,2023-04-19,1332.0,2822.29,1173,3310546.17,Antiguo / Alto valor,True,False
+5533142,Impermeabilizante acrílico 10 años 19 L,Suministros Peninsulares,Mérida,Acabados,2023-01-25,1416.0,2902.98,1133,3289076.34,Antiguo / Alto valor,True,False
+5751824,Rotomartillo SDS 800 W,Distribuciones Sonorenses,Hermosillo,Herramienta,2023-05-21,1300.0,4992.98,639,3190514.2199999997,Antiguo / Alto valor,True,False
+4053873,Impermeabilizante acrílico 10 años 19 L,Grupo Ferretero Occidente,Guadalajara,Acabados,2023-05-24,1297.0,3333.93,934,3113890.6199999996,Antiguo / Alto valor,True,False
+2545028,Rotomartillo SDS 800 W,Insumos Industriales de Querétaro,Querétaro,Herramienta,2023-12-20,1087.0,3946.96,771,3043106.16,Antiguo / Alto valor,True,False
+9238526,Impermeabilizante acrílico 5 años 19 L,Ferremayoreo del Centro,Toluca,Acabados,2023-05-14,1307.0,2291.42,1262,2891772.04,Antiguo / Alto valor,True,False
+2573602,Arnés de cuerpo completo 1 anillo,Materiales del Valle,Puebla,Seguridad,2023-08-12,1217.0,2348.3,1230,2888409.0,Antiguo / Alto valor,True,False
+1989649,Arnés de cuerpo completo 1 anillo,Distribuciones Sonorenses,Hermosillo,Seguridad,2023-08-26,1203.0,2022.34,1427,2885879.1799999997,Antiguo / Alto valor,True,True
+9202768,Taladro percutor 800 W,Grupo Constructor Lagunero,Torreón,Herramienta,2023-11-19,1118.0,2235.21,1260,2816364.6,Antiguo / Alto valor,True,False
+8151098,Impermeabilizante acrílico 10 años 19 L,Aceros del Bajío,León,Acabados,2023-06-11,1279.0,2434.58,1111,2704818.38,Antiguo / Alto valor,True,False
+1814892,Tinaco 450 L,Ferremayoreo del Centro,Toluca,Plomería,2023-06-09,1281.0,2962.95,912,2702210.4,Antiguo / Alto valor,True,False
+4762119,Impermeabilizante acrílico 10 años 19 L,Abastecedora Oaxaqueña,Oaxaca,Acabados,2023-12-10,1097.0,2399.41,1108,2658546.28,Antiguo / Alto valor,True,False
+8209716,Cable THW cal. 14,Proveedora Fronteriza,Tijuana,Eléctrico,2023-04-01,1350.0,2526.26,1050,2652573.0,Antiguo / Alto valor,True,False
+1798758,Taladro percutor 500 W,Grupo Constructor Lagunero,Torreón,Herramienta,2023-08-23,1206.0,1916.44,1383,2650436.52,Antiguo / Alto valor,True,True
+6746846,"Esmeriladora angular 7""",Comercializadora del Golfo,Veracruz,Herramienta,2023-10-26,1142.0,1893.86,1374,2602163.6399999997,Antiguo / Alto valor,True,True
+3976509,Rotomartillo SDS 800 W,Suministros Peninsulares,Mérida,Herramienta,2023-10-16,1152.0,1952.28,1310,2557486.8,Antiguo / Alto valor,True,True
+2292841,"Llave de paso 1/2""",Suministros Peninsulares,Mérida,Plomería,2023-12-18,1089.0,11705.0,217,2539985.0,Antiguo / Alto valor,True,False
+1709008,Rotomartillo SDS 800 W,Abastecedora Oaxaqueña,Oaxaca,Herramienta,2023-06-27,1263.0,4561.2,549,2504098.8,Antiguo / Alto valor,True,False
+6967959,Cable THW cal. 10,Grupo Constructor Lagunero,Torreón,Eléctrico,2023-09-11,1187.0,1879.77,1316,2473777.32,Antiguo / Alto valor,True,True
+1296195,"Rotomartillo SDS 1,050 W",Comercializadora del Golfo,Veracruz,Herramienta,2023-01-15,1426.0,1940.34,1258,2440947.7199999997,Antiguo / Alto valor,True,False
+9691767,Arnés de cuerpo completo 3 anillos,Aceros del Bajío,León,Seguridad,2023-11-01,1136.0,2166.09,1099,2380532.91,Antiguo / Alto valor,True,False
+3999648,Impermeabilizante acrílico 5 años 19 L,Comercializadora del Golfo,Veracruz,Acabados,2023-01-05,1436.0,3024.97,786,2377626.42,Antiguo / Alto valor,True,False
+3506467,Impermeabilizante acrílico 10 años 19 L,Grupo Ferretero Occidente,Guadalajara,Acabados,2023-08-11,1218.0,2901.11,796,2309283.56,Antiguo / Alto valor,True,False
+5199368,Cable THW cal. 12,Distribuidora Norteña,Monterrey,Eléctrico,2023-05-23,1298.0,1646.1,1388,2284786.8,Antiguo / Alto valor,True,True
+3043131,"Tinaco 1,100 L",Suministros Peninsulares,Mérida,Plomería,2023-01-13,1428.0,1901.5,1181,2245671.5,Antiguo / Alto valor,True,False
+8421329,Taladro percutor 500 W,Abastecedora Oaxaqueña,Oaxaca,Herramienta,2023-03-05,1377.0,1520.55,1468,2232167.4,Antiguo / Alto valor,True,True
+1188429,"Rotomartillo SDS 1,050 W",Proveedora Fronteriza,Tijuana,Herramienta,2023-07-11,1249.0,4418.46,490,2165045.4,Antiguo / Alto valor,True,False
+2304349,Cable THW cal. 14,Aceros del Bajío,León,Eléctrico,2023-11-13,1124.0,1675.93,1241,2079829.1300000001,Antiguo / Alto valor,True,False
+3953647,Cable THW cal. 10,Distribuciones Sonorenses,Hermosillo,Eléctrico,2023-06-23,1267.0,2530.56,816,2064936.96,Antiguo / Alto valor,True,False
+9893585,Cable THW cal. 10,Aceros del Bajío,León,Eléctrico,2023-07-01,1259.0,1809.89,1120,2027076.8,Antiguo / Alto valor,True,False
+9025415,Botas dieléctricas talla 27,Aceros del Bajío,León,Seguridad,2024-01-08,1068.0,1407.81,1434,2018799.54,Antiguo / Alto valor,True,True
+8899415,Impermeabilizante acrílico 10 años 19 L,Suministros Peninsulares,Mérida,Acabados,2024-01-04,1072.0,2848.06,698,1987945.88,Antiguo / Alto valor,True,False
+1449578,Taladro percutor 650 W,Distribuidora Norteña,Monterrey,Herramienta,2023-09-25,1173.0,1400.6,1408,1972044.7999999998,Antiguo / Alto valor,True,True
+7622526,Cable THW cal. 14,Suministros Peninsulares,Mérida,Eléctrico,2023-01-14,1427.0,1959.85,974,1908893.9,Antiguo / Alto valor,True,False
+5118673,Arnés de cuerpo completo 1 anillo,Eléctrica Central,Ciudad de México,Seguridad,2023-08-14,1215.0,1660.4,1143,1897837.2000000002,Antiguo / Alto valor,True,False
+6985496,Impermeabilizante acrílico 5 años 19 L,Herrajes y Tornillería Pacífico,Mazatlán,Acabados,2023-02-01,1409.0,1468.85,1231,1808154.3499999999,Antiguo / Alto valor,True,False
+1198298,"Tinaco 1,100 L",Eléctrica Central,Ciudad de México,Plomería,2023-10-17,1151.0,2963.88,609,1805002.9200000002,Antiguo / Alto valor,True,False
+9423489,Extensión uso rudo 5 m,Suministros Peninsulares,Mérida,Eléctrico,2023-04-06,1345.0,47162.0,37,1744994.0,Antiguo / Alto valor,True,False
+5231892,Botas dieléctricas talla 27,Comercializadora del Golfo,Veracruz,Seguridad,2023-04-21,1330.0,1157.61,1478,1710947.5799999998,Antiguo / Alto valor,True,True
+1064388,Rotomartillo SDS 800 W,Abastecedora Oaxaqueña,Oaxaca,Herramienta,2023-03-09,1373.0,4606.58,371,1709041.18,Antiguo / Alto valor,True,False
+4827275,"Tinaco 1,100 L",Suministros Peninsulares,Mérida,Plomería,2023-03-21,1361.0,2991.58,567,1696225.8599999999,Antiguo / Alto valor,True,False
+8147414,"Esmeriladora angular 7""",Distribuidora Norteña,Monterrey,Herramienta,2023-07-01,1259.0,1584.21,1057,1674509.97,Antiguo / Alto valor,True,False
+4946239,Tinaco 750 L,Materiales del Valle,Puebla,Plomería,2023-10-17,1151.0,1568.45,1067,1673536.1500000001,Antiguo / Alto valor,True,False
+5864466,Pintura vinílica blanca 4 L,Suministros Peninsulares,Mérida,Acabados,2023-02-26,1384.0,1364.21,1205,1643873.05,Antiguo / Alto valor,True,False
+9321654,"Esmeriladora angular 7""",Grupo Constructor Lagunero,Torreón,Herramienta,2023-11-15,1122.0,2172.58,747,1622917.26,Antiguo / Alto valor,True,False
+9113900,Arnés de cuerpo completo 1 anillo,Eléctrica Central,Ciudad de México,Seguridad,2023-03-04,1378.0,1292.38,1216,1571534.08,Antiguo / Alto valor,True,False
+9842000,Arnés de cuerpo completo 1 anillo,Materiales del Valle,Puebla,Seguridad,2023-01-15,1426.0,1794.87,854,1532818.98,Antiguo / Alto valor,True,False
+2274395,Impermeabilizante acrílico 5 años 19 L,Insumos Industriales de Querétaro,Querétaro,Acabados,2023-04-28,1323.0,1584.9,966,1531013.4000000001,Antiguo / Alto valor,True,False
+7488061,Esmalte alquidálico blanco 1 L,Comercializadora del Golfo,Veracruz,Acabados,2023-12-19,1088.0,19029.0,75,1427175.0,Antiguo / Alto valor,True,False
+3983611,"Esmeriladora angular 7""",Grupo Constructor Lagunero,Torreón,Herramienta,2023-01-28,1413.0,1321.52,1073,1417990.96,Antiguo / Alto valor,True,False
+5478149,Cable THW cal. 14,Distribuidora Norteña,Monterrey,Eléctrico,2023-03-25,1357.0,1751.87,806,1412007.22,Antiguo / Alto valor,True,False
+3962098,Impermeabilizante acrílico 5 años 19 L,Proveedora Fronteriza,Tijuana,Acabados,2023-11-06,1131.0,3369.09,406,1367850.54,Antiguo / Alto valor,True,False
+1645149,Pintura vinílica color 19 L,Materiales del Valle,Puebla,Acabados,2023-07-06,1254.0,1598.55,844,1349176.2,Antiguo / Alto valor,True,False
+1231266,Impermeabilizante acrílico 10 años 19 L,Distribuciones Sonorenses,Hermosillo,Acabados,2023-06-13,1277.0,1994.58,672,1340357.76,Antiguo / Alto valor,True,False
+6706869,Pintura vinílica color 19 L,Distribuidora Norteña,Monterrey,Acabados,2023-10-10,1158.0,1616.16,823,1330099.6800000002,Antiguo / Alto valor,True,False
+3670727,Impermeabilizante acrílico 5 años 19 L,Aceros del Bajío,León,Acabados,2023-07-22,1238.0,2171.07,611,1326523.77,Antiguo / Alto valor,True,False
+9975695,"Esmeriladora angular 4 1/2""",Comercializadora del Golfo,Veracruz,Herramienta,2023-08-07,1222.0,975.59,1315,1282900.85,Antiguo / Alto valor,True,True
+7716851,Sellador 5x1 4 L,Grupo Ferretero Occidente,Guadalajara,Acabados,2023-08-26,1203.0,922.72,1388,1280735.36,Antiguo / Alto valor,True,True
+6779971,Taladro percutor 650 W,Distribuciones Sonorenses,Hermosillo,Herramienta,2023-11-21,1116.0,1232.58,1016,1252301.28,Antiguo / Alto valor,True,False
+6858302,Arnés de cuerpo completo 1 anillo,Grupo Constructor Lagunero,Torreón,Seguridad,2023-06-01,1289.0,1135.38,1088,1235293.4400000002,Antiguo / Alto valor,True,False
+1064499,Cable THW cal. 14,Grupo Ferretero Occidente,Guadalajara,Eléctrico,2023-02-19,1391.0,1392.44,861,1198890.84,Antiguo / Alto valor,True,False
+6758950,Botas dieléctricas talla 28,Suministros Peninsulares,Mérida,Seguridad,2023-10-21,1147.0,1427.34,825,1177555.5,Antiguo / Alto valor,True,False
+9632202,Centro de carga 2 polos,Grupo Constructor Lagunero,Torreón,Eléctrico,2023-04-17,1334.0,1113.44,1040,1157977.6,Antiguo / Alto valor,True,False
+8700277,Juego de desarmadores 12 pzs,Materiales del Valle,Puebla,Herramienta,2023-03-02,1380.0,487.33,1454,708577.82,Antiguo / Alto valor,False,True
+6682251,Extensión uso rudo 10 m,Distribuidora Norteña,Monterrey,Eléctrico,2023-05-14,1307.0,471.0,1489,701319.0,Antiguo / Alto valor,False,True
+5755480,Arena cernida m³,Grupo Constructor Lagunero,Torreón,Construcción,2023-09-01,1197.0,465.58,1471,684868.1799999999,Antiguo / Alto valor,False,True
+8559378,Arena cerndia m³,Insumos Industriales de Querétaro,Querétaro,Construcción,2023-08-28,1201.0,455.57,1316,599530.12,Antiguo / Alto valor,False,True
+9270634,Extensión uso rudo 5 m,Comercializadora del Golfo,Veracruz,Eléctrico,2023-03-06,1376.0,462.04,1294,597879.76,Antiguo / Alto valor,False,True
+6105039,"Llave de paso 1/2""",Proveedora Fronteriza,Tijuana,Plomería,2023-06-07,1283.0,285.35,1395,398063.25000000006,Antiguo / Alto valor,False,True
+2309377,"Varilla corrugada 3/8""",Grupo Ferretero Occidente,Guadalajara,Construcción,2023-02-03,1407.0,261.4,1483,387656.19999999995,Antiguo / Alto valor,False,True
+3809500,Sellador 5x1 19 L,Distribuciones Sonorenses,Hermosillo,Acabados,2023-07-04,1256.0,281.94,1365,384848.1,Antiguo / Alto valor,False,True
+3993622,Flexómetro 8 m,Insumos Industriales de Querétaro,Querétaro,Herramienta,2023-08-17,1212.0,215.05,1462,314403.10000000003,Antiguo / Alto valor,False,True
+1282731,Flexómetro 5 m,Distribuciones Sonorenses,Hermosillo,Herramienta,2023-08-28,1201.0,225.38,1365,307643.7,Antiguo / Alto valor,False,True
+7471251,Juego de desarmadores 12 pzs,Distribuidora Norteña,Monterrey,Herramienta,2023-07-10,1250.0,200.85,1490,299266.5,Antiguo / Alto valor,False,True
+2832285,Casco de seguridad clase G,Abastecedora Oaxaqueña,Oaxaca,Seguridad,2023-05-22,1299.0,194.8,1300,253240.00000000003,Antiguo / Alto valor,False,True
+9220721,Esmalte alquidálico negro 1 L,Aceros del Bajío,León,Acabados,2023-07-16,1244.0,193.86,1298,251630.28000000003,Antiguo / Alto valor,False,True
+4692603,Chaleco reflejante verde,Abastecedora Oaxaqueña,Oaxaca,Seguridad,2023-06-12,1278.0,154.34,1460,225336.4,Antiguo / Alto valor,False,True
+4069547,Candado de latón 50 mm,Distribuidora Norteña,Monterrey,Ferretería,2023-02-19,1391.0,139.68,1426,199183.68000000002,Antiguo / Alto valor,False,True
+5813024,"Varilla corrugada 3/8""",Insumos Industriales de Querétaro,Querétaro,Construcción,2023-04-02,1349.0,146.33,1336,195496.88,Antiguo / Alto valor,False,True
+8687361,Guante de nitrilo caja 50,Proveedora Fronteriza,Tijuana,Seguridad,2023-12-25,1082.0,133.65,1441,192589.65,Antiguo / Alto valor,False,True
+5084656,Casco de seguridad clase G,Distribuidora Norteña,Monterrey,Seguridad,2023-09-02,1196.0,116.3,1398,162587.4,Antiguo / Alto valor,False,True
+7272364,Chaleco reflejante naranja,Distribuidora Norteña,Monterrey,Seguridad,2023-06-20,1270.0,109.37,1435,156945.95,Antiguo / Alto valor,False,True
+5970544,"Cespol flexible 1 1/2""",Comercializadora del Golfo,Veracruz,Plomería,2023-02-28,1382.0,106.13,1408,149431.03999999998,Antiguo / Alto valor,False,True
+8054899,Silicón transparente 280 ml,Comercializadora del Golfo,Veracruz,Acabados,2023-05-12,1309.0,91.11,1387,126369.56999999999,Antiguo / Alto valor,False,True
+8476236,Silicón blanco 280 ml,Suministros Peninsulares,Mérida,Acabados,2023-11-03,1134.0,92.14,1313,120979.82,Antiguo / Alto valor,False,True
+7605612,Mortero 50 kg,Grupo Constructor Lagunero,Torreón,Construcción,2023-07-10,1250.0,87.3,1337,116720.09999999999,Antiguo / Alto valor,False,True
+6477056,"CESPOL FLEXIBLE 1 1/2""",Insumos Industriales de Querétaro,Querétaro,Plomería,2023-06-26,1264.0,72.3,1446,104545.8,Antiguo / Alto valor,False,True
+7448466,Chaleco reflejante naranja,Distribuciones Sonorenses,Hermosillo,Seguridad,2023-10-28,1140.0,79.3,1303,103327.9,Antiguo / Alto valor,False,True
+5609921,"Taquete plástico 1/4"" bolsa 100",Distribuciones Sonorenses,Hermosillo,Ferretería,2023-07-21,1239.0,72.41,1402,101518.81999999999,Antiguo / Alto valor,False,True
+1754295,Lentes de seguridad claros,Grupo Ferretero Occidente,Guadalajara,Seguridad,2023-06-23,1267.0,69.61,1310,91189.1,Antiguo / Alto valor,False,True
+7236494,"Cadena galvanizada 1/4"" m",Materiales Huasteca,San Luis Potosí,Ferretería,2023-02-05,1405.0,64.99,1350,87736.5,Antiguo / Alto valor,False,True
+6863754,"Taquete plástico 1/4"" bolsa 100",Eléctrica Central,Ciudad de México,Ferretería,2023-10-12,1156.0,58.71,1432,84072.72,Antiguo / Alto valor,False,True
+5057634,"Codo PVC 90° 2""",Proveedora Fronteriza,Tijuana,Plomería,2023-08-23,1206.0,58.43,1396,81568.28,Antiguo / Alto valor,False,True
+2247611,"Cadena galvanizada 1/4"" m",Grupo Ferretero Occidente,Guadalajara,Ferretería,2023-09-11,1187.0,52.88,1410,74560.8,Antiguo / Alto valor,False,True
+4756564,Contacto dúplex polarizado,Grupo Ferretero Occidente,Guadalajara,Eléctrico,2023-06-14,1276.0,46.36,1437,66619.31999999999,Antiguo / Bajo valor,False,True
+2338280,"Codo PVC 90° 2""",Aceros del Bajío,León,Plomería,2023-10-18,1150.0,43.51,1469,63916.189999999995,Antiguo / Bajo valor,False,True
+4737772,"Tornillo hexagonal 3/8""",Grupo Ferretero Occidente,Guadalajara,Ferretería,2023-01-22,1419.0,41.64,1476,61460.64,Antiguo / Bajo valor,False,True
+8175647,Contacto dúplex con tierra,Materiales del Valle,Puebla,Eléctrico,2023-01-11,1430.0,29.68,1479,43896.72,Antiguo / Bajo valor,False,True
+4212958,Block hueco 15x20x40,Distribuciones Sonorenses,Hermosillo,Construcción,2023-09-22,1176.0,21.47,1476,31689.719999999998,Antiguo / Bajo valor,False,True
+9346577,"Tornillo hexagonal 1/4""",Ferremayoreo del Centro,Toluca,Ferretería,2023-03-04,1378.0,20.36,1419,28890.84,Antiguo / Bajo valor,False,True
+5846784,"Codo PVC 90° 1/2""",Proveedora Fronteriza,Tijuana,Plomería,2023-01-19,1422.0,18.0,1493,26874.0,Antiguo / Bajo valor,False,True
+3374070,Block hueco 15x20x40,Eléctrica Central,Ciudad de México,Construcción,2023-09-06,1192.0,15.45,1488,22989.6,Antiguo / Bajo valor,False,True

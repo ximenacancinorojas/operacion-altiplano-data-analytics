@@ -1,0 +1,10 @@
+﻿columna,tipo,tipos,unicos,nulos,vacios,solo_espacios,marcadores,espacios_anomalos,negativos,ceros
+SKU,object,{'int': 2675},2675,0,0,0,0,0,0,0
+Producto,object,{'str': 2675},164,0,0,0,0,20,0,0
+Categoría,object,{'str': 2675},64,0,0,0,0,23,0,0
+Precio (MXN),object,"{'float': 2552, 'int': 77, 'str': 46}",2633,0,5,0,0,0,5,0
+Existencias,object,{'int': 2675},1121,0,0,0,0,0,0,160
+Proveedor,object,{'str': 2675},15,0,0,0,0,0,0,0
+Ciudad,object,{'str': 2675},97,0,0,0,0,15,0,0
+Fecha de alta,object,"{'datetime': 2634, 'str': 41}",1202,0,4,0,6,0,0,0
+Contacto,object,{'str': 2675},51,0,0,0,0,0,0,0

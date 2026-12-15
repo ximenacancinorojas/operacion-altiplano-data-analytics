@@ -1,0 +1,31 @@
+﻿tipo,entidad,articulos,registrados,disponibles,cobertura,faltantes
+Proveedor,Abastecedora Oaxaqueña,4,4,4,1.0,
+Proveedor,Aceros del Bajío,4,4,4,1.0,
+Proveedor,Comercializadora del Golfo,4,4,4,1.0,
+Proveedor,Distribuciones Sonorenses,4,4,4,1.0,
+Proveedor,Distribuidora Norteña,4,4,4,1.0,
+Proveedor,Grupo Constructor Lagunero,4,4,4,1.0,
+Proveedor,Proveedora Fronteriza,4,4,4,1.0,
+Proveedor,Grupo Ferretero Occidente,4,4,4,1.0,
+Proveedor,Herrajes y Tornillería Pacífico,4,4,4,1.0,
+Proveedor,Insumos Industriales de Querétaro,4,4,4,1.0,
+Proveedor,Materiales Huasteca,4,4,4,1.0,
+Ciudad,Hermosillo,4,4,4,1.0,
+Ciudad,Guadalajara,4,4,4,1.0,
+Proveedor,Suministros Peninsulares,4,4,4,1.0,
+Ciudad,Veracruz,4,4,4,1.0,
+Ciudad,Querétaro,4,4,4,1.0,
+Ciudad,San Luis Potosí,4,4,4,1.0,
+Ciudad,León,4,4,4,1.0,
+Ciudad,Monterrey,4,4,4,1.0,
+Ciudad,Mazatlán,4,4,4,1.0,
+Ciudad,Mérida,4,4,4,1.0,
+Ciudad,Oaxaca,4,4,4,1.0,
+Ciudad,Torreón,4,4,4,1.0,
+Ciudad,Tijuana,4,4,4,1.0,
+Proveedor,Eléctrica Central,4,3,3,0.75,ART-b58bb5d7789c
+Proveedor,Ferremayoreo del Centro,4,3,3,0.75,ART-b58bb5d7789c
+Proveedor,Materiales del Valle,4,3,3,0.75,ART-d29636493633
+Ciudad,Ciudad de México,4,3,3,0.75,ART-b58bb5d7789c
+Ciudad,Puebla,4,3,3,0.75,ART-d29636493633
+Ciudad,Toluca,4,3,3,0.75,ART-b58bb5d7789c
